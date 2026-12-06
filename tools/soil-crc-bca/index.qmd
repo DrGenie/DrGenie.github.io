@@ -15,7 +15,7 @@ range of assumptions under which the conclusion flips.
 
 For researchers and partners evaluating agricultural production trials.
 
-[Open the tool](/farming-bca-tool-v18/){.open}
+[Open the tool](/farming-bca-tool-v19/){.open}
 
 ::: {.note}
 Project lead and publisher: Dr Frank Wogbe Agbola. Tool developed by Mesfin Genie.
