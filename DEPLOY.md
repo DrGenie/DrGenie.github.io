@@ -1,18 +1,20 @@
 # Deploy
 
-Unzip and drag the folder's contents onto
-github.com/DrGenie/DrGenie.github.io/upload/main. Nothing to delete.
+Upload to **DrGenie.github.io**, the repository that serves mesfingenie.com:
+github.com/DrGenie/DrGenie.github.io/upload/main
 
-This version is the previous look, with a few quiet additions kept:
+Unzip, then drag the folder's contents onto that page and commit. Nothing to
+delete.
 
-- Back to top on long pages.
-- Reading time under each post title.
-- "Keep reading": three related posts as plain links at the end of each post.
-- "All citations as BibTeX" link at the top of Papers.
-- Skip-to-content link for keyboard and screen-reader users.
-- Citations set to 1009 in the metrics file and on the About page.
-- Site-wide link preview card redrawn in the current design.
+## Adding a paper
 
-Reverted from the last version: the self-hosted font (back to the same
-Google-served Inter as before), the homepage thumbnails and at-a-glance
-line, the "Start here" block on Papers, and the visual grid on Writing.
+Edit assets/publications.json on GitHub (copy an existing entry, change the
+fields, commit). The papers page rebuilds itself on the next deploy.
+
+## Tools
+
+eMANDEVAL Future and STEPS are served from this repository. Dementia Support
+Choices, LonelyLess (/LonelyLessDCE/) and the SOIL CRC tool
+(/farming-bca-tool-v19/) are served from their own repositories, so updating
+those repositories updates the tools. When you release a new BCA version,
+change v19 in tools/index.qmd and index.qmd.

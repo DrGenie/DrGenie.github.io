@@ -1064,3 +1064,97 @@ details.more[open] > summary { margin-bottom: 0.9rem; }
 .rt { font-size: 0.82rem; color: $muted; margin: 0.35rem 0 0; }
 .keep { margin-top: 2rem; }
 .keep h2 { margin-top: 0; font-size: 1.05rem; }
+
+// ---------------------------------------------------------------------------
+// 22. December 2026 redesign: quieter lists, everything extra folds away
+// ---------------------------------------------------------------------------
+
+// Plain row of links, spaced rather than separated by symbols.
+.linkrow { display: flex; flex-wrap: wrap; gap: 0.4rem 1.3rem; margin: 0.9rem 0 0; font-size: 0.95rem; }
+.linkrow a { font-weight: 500; }
+
+// A small chevron used by every disclosure that is not a button.
+%chev {
+  content: ""; display: inline-block; width: 0.42em; height: 0.42em;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg); transition: transform 0.15s ease; margin-left: 0.45em; vertical-align: 0.12em;
+}
+
+// Tools
+.tools { list-style: none; padding: 0; margin: 0.6rem 0 0; border-top: 1px solid $rule; }
+.tool { border-bottom: 1px solid $rule-soft; padding: 0.85rem 0 0.8rem; max-width: 100%; }
+.tool-name { font-size: 1.02rem; font-weight: 600; margin: 0 0 0.15rem; }
+.tool-name a { color: $ink-strong; text-decoration: none; border-bottom: 1px solid $rule; }
+.tool-line { font-size: 0.93rem; color: $ink; margin: 0 0 0.2rem; max-width: 62ch; }
+details.tool-more > summary {
+  cursor: pointer; list-style: none; display: inline-block; font-size: 0.82rem; color: $muted;
+  &::-webkit-details-marker { display: none; }
+  &::after { @extend %chev; }
+}
+details.tool-more[open] > summary::after { transform: rotate(45deg); }
+details.tool-more dl { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.35rem 1rem; margin: 0.55rem 0 0.2rem; font-size: 0.88rem; }
+details.tool-more dt { color: $muted; font-weight: 500; }
+details.tool-more dd { margin: 0; max-width: 60ch; }
+@media (max-width: 560px) { details.tool-more dl { grid-template-columns: 1fr; gap: 0.1rem; } details.tool-more dd { margin-bottom: 0.4rem; } }
+@media (hover: hover) { .tool-name a:hover { color: $accent; border-color: $accent; } }
+
+// Research strands
+details.strand { border-bottom: 1px solid $rule-soft; }
+details.strand:first-of-type { border-top: 1px solid $rule; margin-top: 1rem; }
+details.strand > summary {
+  cursor: pointer; list-style: none; padding: 0.8rem 1.6rem 0.8rem 0; position: relative;
+  &::-webkit-details-marker { display: none; }
+  &::after { @extend %chev; position: absolute; right: 0.3rem; top: 1.15rem; color: $muted; }
+}
+details.strand[open] > summary::after { transform: rotate(45deg); }
+.strand-name { display: block; font-weight: 600; color: $ink-strong; }
+.strand-line { display: block; font-size: 0.88rem; color: $muted; margin-top: 0.1rem; }
+details.strand[open] { padding-bottom: 0.6rem; }
+
+// Papers: open years as quiet headings, older years as rows that open
+h3.yr { font-size: 0.86rem; font-weight: 600; color: $muted; margin: 1.4rem 0 0.2rem; }
+details.yr-sec > summary { font-weight: 600; color: $ink; }
+details.yr-sec > summary::after { @extend %chev; color: $muted; }
+details.yr-sec[open] > summary::after { transform: rotate(45deg); }
+.sec-n { font-weight: 400; color: $muted; font-size: 0.82rem; margin-left: 0.4rem; }
+details.yr-sec + details.yr-sec > summary { border-top: 0; }
+
+// The choice task, folded on the homepage
+details.try { margin-top: 2rem; }
+details.try[open] .ct { margin-top: 0.3rem; }
+
+@media (prefers-reduced-motion: reduce) { details > summary::after { transition: none; } }
+
+// ---------------------------------------------------------------------------
+// 23. Footer gap, for real: Quarto's page grid adds an empty 60px row under
+// the content ([content-bottom] 60px [page-bottom]) and a 17px margin on main.
+// ---------------------------------------------------------------------------
+#quarto-content.page-columns,
+body .page-columns#quarto-content {
+  grid-template-rows: [content-top] max-content [content-bottom] 0 [page-bottom] !important;
+}
+main.content { margin-bottom: 0 !important; padding-bottom: 1.6rem !important; }
+main.content > section:last-child > :last-child,
+main.content > :last-child { margin-bottom: 0; }
+
+// Footer text sits on the same left edge as the page text.
+.nav-footer { max-width: 736px; padding-left: $gutter !important; padding-right: $gutter !important; }
+.nav-footer .nav-footer-left { padding: 0 !important; margin: 0 !important; }
+
+// Headings: Quarto underlines h2; the lists below already carry a rule.
+main h2, main .h2 { border-bottom: 0 !important; padding-bottom: 0 !important; }
+
+// Lists of papers, tools and posts: dark titles, underline on hover only,
+// so a page of links does not become a page of red lines.
+.plain-list li > a { color: $ink-strong; text-decoration: none; font-weight: 500; }
+@media (hover: hover) { .plain-list li > a:hover { color: $accent; text-decoration: underline; text-underline-offset: 0.16em; } }
+.plain-list .pl-meta { font-size: 0.85rem; }
+
+// Papers grouped by year: the year is already the heading.
+h3.yr + .rec-list .rec-year, details.yr-sec .rec-year { display: none; }
+h3.yr + .rec-list .rec, details.yr-sec .rec { grid-template-columns: 1fr; }
+h3.yr + .rec-list { margin-top: 0.2rem; }
+
+// Tools: no extra space under a closed "Details".
+.tool details { margin: 0; }
+.tool { padding: 0.8rem 0 0.7rem; }
