@@ -180,8 +180,26 @@
     buttons.forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-filter") === topic));
     });
-    count.textContent = shown + (shown === 1 ? " paper" : " papers");
+    var activeNow = topic !== "all" || term !== "";
+    count.textContent = activeNow ? shown + (shown === 1 ? " match" : " matches") : "";
+
+    // Collapsed years and sections: while searching or filtering, open the
+    // ones with matches and hide the empty ones; otherwise restore them.
+    var active = topic !== "all" || term !== "";
+    secs.forEach(function (d) {
+      var hits = Array.prototype.some.call(d.querySelectorAll("[data-topic]"), function (el) { return el.style.display !== "none"; });
+      d.style.display = active && !hits ? "none" : "";
+      d.open = active ? hits : d.getAttribute("data-was-open") === "1";
+    });
+    yrs.forEach(function (h) {
+      var ul = h.nextElementSibling;
+      var hits = ul && Array.prototype.some.call(ul.querySelectorAll("[data-topic]"), function (el) { return el.style.display !== "none"; });
+      h.style.display = active && !hits ? "none" : "";
+    });
   }
+  var secs = Array.prototype.slice.call(document.querySelectorAll("details.sec"));
+  secs.forEach(function (d) { d.setAttribute("data-was-open", d.open ? "1" : "0"); });
+  var yrs = Array.prototype.slice.call(document.querySelectorAll("h3.yr"));
   apply = function (t) { topic = t; run(); };
 
   if (search) {

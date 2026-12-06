@@ -3,6 +3,10 @@ lang: en-AU
 project:
   type: website
   output-dir: _site
+  pre-render:
+    - scripts/build_publications.py
+  post-render:
+    - scripts/fix_titles.py
   render:
     - index.qmd
     - 404.qmd
