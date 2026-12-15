@@ -97,3 +97,26 @@ ess = "".join('<li><a href="/blog/posts/%s/">%s</a></li>' % (p["slug"], p["title
 (ROOT / "teaching" / "_essays.qmd").write_text(
     '```{=html}\n<ul class="plain-list">%s</ul>\n<p class="more-link"><a href="/blog/">All %d essays</a></p>\n```\n'
     % (ess, len(posts)), encoding="utf-8")
+
+# Essays page: the full list with topic filters, newest first.
+import datetime
+TOPICS = ["Everyday", "Health and policy", "Methods"]
+key = lambda t: t.lower().replace(" ", "-")
+rows = []
+for p in posts:
+    d = datetime.date.fromisoformat(p["date"])
+    rows.append('<li class="es" data-topic="%s"><a class="es-title" href="/blog/posts/%s/">%s</a>'
+                '<p class="es-desc">%s</p><p class="es-meta"><span>%s</span><span>%s</span></p></li>'
+                % (key(p["topic"]), p["slug"], p["title"], p["description"], d.strftime("%B %Y"), p["topic"]))
+chips = '<button type="button" data-t="all" aria-pressed="true">All <span>%d</span></button>' % len(posts) + "".join(
+    '<button type="button" data-t="%s" aria-pressed="false">%s <span>%d</span></button>'
+    % (key(t), t, sum(p["topic"] == t for p in posts)) for t in TOPICS)
+top = posts[0]
+lead = ('<a class="es-lead" href="/blog/posts/%s/"><img src="/assets/social/%s-og.png" alt="" width="1200" height="630" loading="eager">'
+        '<span class="es-lead-k">Latest</span><span class="es-lead-t">%s</span><span class="es-lead-d">%s</span></a>\n'
+        % (top["slug"], top["slug"], top["title"], top["description"]))
+(ROOT / "blog" / "_list.qmd").write_text(
+    '```{=html}\n' + lead + '<div class="es-tools"><div class="es-chips" role="group" aria-label="Filter essays by topic">%s</div>'
+    '<input type="search" id="es-search" placeholder="Search essays" aria-label="Search essays"></div>\n'
+    '<ul class="es-list" id="es-list">\n%s\n</ul>\n<p class="note" id="es-none" hidden>No essay matches. Try another word.</p>\n```\n'
+    % (chips, "\n".join(rows)), encoding="utf-8")

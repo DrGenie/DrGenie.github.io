@@ -38,8 +38,8 @@ Create `blog/posts/<slug>/index.qmd` with `title`, `description`, `image`,
     <div class="share" data-share></div>
     ```
 
-Then regenerate its preview images by running the snippet in
-`scripts/make-social-images.py`.
+Add it to `assets/posts.json` (slug, title, description, date, topic), then draw
+its share cards with `python3 scripts/make-social-cards.py <slug>`.
 
 ## Raw HTML in a .qmd
 

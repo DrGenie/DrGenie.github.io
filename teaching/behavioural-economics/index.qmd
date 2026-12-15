@@ -7,6 +7,14 @@ Selected lecture decks from ECON3111. Shared for study and reference. Please cit
 appropriately and do not redistribute commercially.
 
 ```{=html}
+<a class="feature" href="/econ3111-lab/">
+<span class="feature-k">ECON3111 Online Laboratory</span>
+<span class="feature-t">Weekly simulations, experiments, quizzes and a short podcast that go with these slides.</span>
+<span class="feature-go">Open the lab</span>
+</a>
+```
+
+```{=html}
 <ul class="rec-list">
 <li class="rec">
   <div class="rec-year">Lecture 1</div>

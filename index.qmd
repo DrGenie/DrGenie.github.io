@@ -92,7 +92,7 @@ and families can use.
 <details class="fold">
 <summary>Teaching and supervision</summary>
 <div class="fold-body">
-<p>Course coordinator for Behavioural Economics (ECON3111), Health Economics and Finance (ECON2112) and Introduction to Health Economics and Finance (ECON3011). Four current PhD candidates. <a href="/teaching/">Teaching</a></p>
+<p>Course coordinator for Behavioural Economics (ECON3111), Health Economics and Finance (ECON2112) and Introduction to Health Economics and Finance (ECON3011). Students work through the <a href="/econ3111-lab/">ECON3111 Online Laboratory</a>. Four current PhD candidates. <a href="/teaching/">Teaching</a></p>
 </div>
 </details>
 
