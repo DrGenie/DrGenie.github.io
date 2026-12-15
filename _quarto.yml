@@ -7,6 +7,7 @@ project:
     - scripts/build_publications.py
   post-render:
     - scripts/fix_titles.py
+    - scripts/redirects.py
   render:
     - index.qmd
     - 404.qmd
@@ -18,19 +19,11 @@ project:
     - research/projects/decision-support-tools/index.qmd
     - research/projects/mandeval/index.qmd
     - research/projects/fetp-india/index.qmd
-    - publications/index.qmd
-    - tools/index.qmd
     - tools/emandeval/index.qmd
     - tools/steps/index.qmd
     - tools/soil-crc-bca/index.qmd
-    - about/index.qmd
     - teaching/index.qmd
     - teaching/behavioural-economics/index.qmd
-    - conferences/index.qmd
-    - supervision/index.qmd
-    - grants/index.qmd
-    - writing/index.qmd
-    - cv/index.qmd
     - blog/index.qmd
     - blog/posts/*/index.qmd
   resources:
@@ -41,6 +34,7 @@ project:
     - eMANDEVA-DecisionAid-V18/**
     - farming-bca-tool-v18/**
     - STEPS-FETP-DecisionAid-V20/**
+    - cv/mesfin-genie-cv.pdf
     #
     # cv/mesfin-genie-cv.pdf does not need a line here: Quarto copies local
     # files that a page links to.
@@ -66,22 +60,15 @@ website:
     pinned: false
     collapse-below: lg
     background: "#ffffff"
-    foreground: "#16232b"
+    foreground: "#1c2024"
     title: "Dr Genie"
     left:
+      - text: "Profile"
+        href: /
       - text: "Research"
         href: /research/
-      - text: "Papers"
-        href: /publications/
-      - text: "Tools"
-        href: /tools/
-      - text: "Writing"
-        href: /blog/
-      - text: "About"
-        href: /about/
-    right:
-      - text: "CV"
-        href: /cv/
+      - text: "Teaching"
+        href: /teaching/
 
   page-footer:
     left: |

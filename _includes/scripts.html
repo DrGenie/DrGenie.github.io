@@ -231,7 +231,7 @@
   if (!host) return;
 
   var url = location.href.split("#")[0];
-  var title = (document.title || "").replace(/\s+–\s+Mesfin Genie$/, "");
+  var title = (document.title || "").replace(/\s+[|\u2013]\s+Mesfin Genie$/, "");
   var eu = encodeURIComponent(url);
   var et = encodeURIComponent(title);
 
@@ -375,6 +375,120 @@
     var box = document.createElement("section"); box.className = "keep"; box.innerHTML = h + "</ul>";
     share.parentNode.insertBefore(box, share.nextSibling);
   }).catch(function () {});
+})();
+
+/* Research: section tabs. The panels are ordinary sections, so without
+   JavaScript they all show and the tab row works as jump links. With it, one
+   panel shows at a time and the address keeps the choice (#papers), so a link
+   to /research/#tools opens the tools. */
+(function () {
+  var bar = document.querySelector(".tabs"); if (!bar) return;
+  var tabs = Array.prototype.slice.call(bar.querySelectorAll('[role="tab"]'));
+  var ids = tabs.map(function (t) { return t.getAttribute("aria-controls"); });
+  document.body.classList.add("js-tabs");
+  // Keep the paper count honest as papers are added.
+  var pp = document.getElementById("papers"), pn = document.querySelector("#tab-papers .tab-n");
+  if (pp && pn) {
+    var n = Array.prototype.filter.call(pp.querySelectorAll("li.rec"), function (li) { return !li.closest("details.grp"); }).length;
+    if (n) pn.textContent = n;
+  }
+  function show(id, focus) {
+    if (ids.indexOf(id) === -1) id = ids[0];
+    tabs.forEach(function (t) {
+      var on = t.getAttribute("aria-controls") === id;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      var p = document.getElementById(t.getAttribute("aria-controls"));
+      if (p) p.hidden = !on;
+      if (on && focus) t.focus();
+    });
+  }
+  bar.addEventListener("click", function (e) {
+    var t = e.target.closest('[role="tab"]'); if (!t) return;
+    e.preventDefault();
+    var id = t.getAttribute("aria-controls");
+    show(id);
+    history.replaceState(null, "", "#" + id);
+    if (bar.getBoundingClientRect().top < 0) bar.scrollIntoView();
+  });
+  bar.addEventListener("keydown", function (e) {
+    var i = tabs.indexOf(document.activeElement); if (i < 0) return;
+    var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : -1;
+    if (j < 0 && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    j = (j + tabs.length) % tabs.length;
+    show(ids[j], true); history.replaceState(null, "", "#" + ids[j]);
+  });
+  // In-page links such as "Published abstracts are under Papers".
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest('a[href*="#"]'); if (!a || a.closest(".tabs")) return;
+    var u = new URL(a.href, location.href);
+    if (u.pathname === location.pathname && ids.indexOf(u.hash.slice(1)) !== -1) {
+      e.preventDefault(); show(u.hash.slice(1)); history.replaceState(null, "", u.hash); bar.scrollIntoView();
+    }
+  });
+  window.addEventListener("hashchange", function () { show(location.hash.slice(1)); });
+  var start = location.hash.slice(1);
+  show(start);
+  if (ids.indexOf(start) !== -1) setTimeout(function () { bar.scrollIntoView(); }, 0);
+  // Press / to search the papers.
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "/" || /input|textarea/i.test(document.activeElement.tagName)) return;
+    var s = document.getElementById("papers-search"); if (!s) return;
+    e.preventDefault(); show("papers"); history.replaceState(null, "", "#papers"); s.focus();
+  });
+})();
+
+/* Copy helpers: "Cite" on each paper copies a formatted reference; the
+   profile's "Copy address" copies the email address. */
+(function () {
+  function copyText(text, done) {
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(done, legacy); } else { legacy(); }
+    function legacy() {
+      var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("button.cite, button[data-copy]"); if (!b) return;
+    var text = b.getAttribute("data-cite") || b.getAttribute("data-copy");
+    var was = b.textContent;
+    copyText(text, function () {
+      b.textContent = "Copied"; b.classList.add("is-done");
+      setTimeout(function () { b.textContent = was; b.classList.remove("is-done"); }, 1600);
+    });
+  });
+})();
+
+/* Profile: open or close every section at once. */
+(function () {
+  var b = document.querySelector(".fold-all"); if (!b) return;
+  var folds = Array.prototype.slice.call(document.querySelectorAll("details.fold"));
+  function sync() {
+    var all = folds.every(function (d) { return d.open; });
+    b.textContent = all ? "Close all" : "Open all";
+    b.setAttribute("aria-pressed", all ? "true" : "false");
+  }
+  b.addEventListener("click", function () {
+    var open = !folds.every(function (d) { return d.open; });
+    folds.forEach(function (d) { d.open = open; }); sync();
+  });
+  folds.forEach(function (d) { d.addEventListener("toggle", sync); });
+  // A link to /#cv opens the profile sections.
+  if (location.hash === "#cv") { folds.forEach(function (d) { d.open = true; }); }
+  sync();
+})();
+
+/* Navigation: mark the current section. Essays belong to Teaching. */
+(function () {
+  var p = location.pathname, sec = /^\/research\//.test(p) || /^\/tools\//.test(p) ? "research" : /^\/(teaching|blog)\//.test(p) ? "teaching" : p === "/" || p === "/index.html" ? "" : null;
+  Array.prototype.forEach.call(document.querySelectorAll(".navbar .nav-link"), function (a) {
+    var h = new URL(a.href, location.href).pathname.replace(/^\/|\/$/g, "");
+    a.classList.remove("active");
+    if (sec !== null && h === sec) { a.classList.add("is-current"); a.setAttribute("aria-current", "page"); }
+  });
 })();
 
 </script>
