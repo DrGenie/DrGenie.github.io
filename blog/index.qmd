@@ -1,5 +1,5 @@
 ---
-title: "Writing"
+title: "Essays"
 description: "Short pieces on why we choose the way we do: everyday behavioural economics, health decisions, and how preference research works."
 listing:
   contents: posts

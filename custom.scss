@@ -3,26 +3,24 @@
 // ---------------------------------------------------------------------------
 // mesfingenie.com — design tokens
 //
-// Palette: deep petrol ink on a near-neutral white, one claret accent.
-// Deliberately not the cream + terracotta + high-contrast-serif combination
-// that most generated sites land on.
+// Palette: near-black ink on white, one deep pine accent for links and the
+// current section.
 //
-// Type: Spectral throughout. One family, used at different weights and sizes.
-// Spectral is a screen-first text serif with low stroke contrast and sharp,
-// slightly narrow forms — legible at 19px and distinctly not a system default.
+// Type: Source Serif 4 for the name and section headings, IBM Plex Sans for
+// text and controls. Both are open fonts served by Google Fonts.
 // ---------------------------------------------------------------------------
 
 $paper:        #ffffff;   // page background
 $paper-2:      #fafafa;   // raised surfaces (choice card)
-$tint:         #f4f5f7;   // option columns, table headers
-$ink:          #16191d;   // body text
-$ink-strong:   #0a0c0f;   // headings
-$muted:        #6a7178;   // metadata, captions
+$tint:         #f4f5f3;   // option columns, table headers
+$ink:          #1c2024;   // body text
+$ink-strong:   #101316;   // headings
+$muted:        #5d656d;   // metadata, captions
 $rule:         #e3e5e8;   // hairlines between records
 $rule-soft:    #eef0f2;
-$accent:       #9a1f35;   // links, current-page marker, selected option
-$accent-deep:  #741627;
-$accent-soft:  #fbeef0;
+$accent:       #1c5a4f;   // links, current-page marker, selected option
+$accent-deep:  #123f37;
+$accent-soft:  #e7f1ee;
 
 $measure:      72ch;
 
@@ -32,8 +30,8 @@ $gutter:       clamp(20px, 5.5vw, 36px);
 
 // Bootstrap / Quarto variable overrides ------------------------------------
 
-$font-family-sans-serif:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-$font-family-serif:       $font-family-sans-serif;
+$font-family-sans-serif:  "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$font-family-serif:       "Source Serif 4", Georgia, "Times New Roman", serif;
 $font-family-monospace:   ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 
 $font-size-root:          17px;
@@ -43,7 +41,7 @@ $line-height-base:        1.6;
 $body-bg:                 $paper;
 $body-color:              $ink;
 
-$headings-font-family:    $font-family-sans-serif;
+$headings-font-family:    $font-family-serif;
 $headings-font-weight:    600;
 $headings-color:          $ink-strong;
 $headings-line-height:    1.16;
@@ -93,8 +91,7 @@ html {
 body {
   font-optical-sizing: auto;
   font-synthesis-weight: none;
-  font-feature-settings: "cv05" 1, "cv11" 1, "ss01" 1;
-  letter-spacing: -0.003em;
+  letter-spacing: 0;
   text-rendering: optimizeLegibility;
   background-color: $paper;
 }
@@ -114,7 +111,7 @@ strong { font-weight: 600; }
 a {
   text-underline-offset: 0.16em;
   text-decoration-thickness: 0.055em;
-  text-decoration-color: rgba(124, 34, 51, 0.35);
+  text-decoration-color: rgba(28, 90, 79, 0.35);
   transition: none;
 
   &:hover {
@@ -211,7 +208,7 @@ h4 {
   --bs-navbar-brand-color: #{$ink-strong};
   --bs-navbar-brand-hover-color: #{$accent};
   --bs-navbar-toggler-border-color: #{$rule};
-  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%2316232b' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%231c2024' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
   --bs-emphasis-color: #{$ink-strong};
   --bs-body-color: #{$ink};
 }
@@ -286,7 +283,7 @@ h4 {
 main.content {
   max-width: 736px;                              // ~66 characters plus gutters
   margin-inline: auto;
-  padding-top: 2.2rem;
+  padding-top: 2.6rem;
   padding-bottom: 1.4rem;
   padding-left: $gutter;
   padding-right: $gutter;
@@ -815,7 +812,7 @@ footer.footer { background: $tint; border-top: 1px solid $rule; }
   border-radius: 2px;
   text-decoration: none;
   cursor: pointer;
-  -webkit-tap-highlight-color: rgba(124, 34, 51, 0.12);
+  -webkit-tap-highlight-color: rgba(28, 90, 79, 0.12);
 
   svg {
     width: 15px;
@@ -914,17 +911,17 @@ img, svg, table, pre, iframe { max-width: 100%; }
   min-height: 44px;
   display: flex;
   align-items: center;
-  -webkit-tap-highlight-color: rgba(124, 34, 51, 0.12);
+  -webkit-tap-highlight-color: rgba(28, 90, 79, 0.12);
 }
 
 .filter button {
   min-height: 42px;
-  -webkit-tap-highlight-color: rgba(124, 34, 51, 0.12);
+  -webkit-tap-highlight-color: rgba(28, 90, 79, 0.12);
 }
 
 .ct-pick, a.open {
   min-height: 46px;
-  -webkit-tap-highlight-color: rgba(124, 34, 51, 0.12);
+  -webkit-tap-highlight-color: rgba(28, 90, 79, 0.12);
 }
 
 // Hover effects only where a pointer exists, so nothing sticks after a tap.
@@ -1158,3 +1155,128 @@ h3.yr + .rec-list { margin-top: 0.2rem; }
 // Tools: no extra space under a closed "Details".
 .tool details { margin: 0; }
 .tool { padding: 0.8rem 0 0.7rem; }
+
+// ---------------------------------------------------------------------------
+// 24. Three-tab structure (Profile, Research, Teaching)
+// ---------------------------------------------------------------------------
+
+// Type: serif for the name and section headings, sans for everything else.
+h1, .title, main h2 { font-family: $font-family-serif; font-weight: 600; letter-spacing: -0.01em; }
+h1, .title { font-size: 2.2rem; }
+main h2 { font-size: 1.42rem; margin-top: 2.4rem; }
+main h3 { font-family: $font-family-sans-serif; }
+.navbar-brand, .navbar .navbar-title { font-family: $font-family-serif; font-size: 1.12rem; font-weight: 600; }
+.standfirst { font-weight: 400; font-size: 1.02rem; }
+.lede { font-size: 1.06rem; color: $ink; max-width: 60ch; }
+
+// Buttons on the profile intro
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.1rem 0 0.6rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.4rem; min-height: 40px;
+  padding: 0.4rem 0.85rem; border: 1px solid $rule; border-radius: 6px; background: $paper;
+  font: 500 0.9rem/1.2 $font-family-sans-serif; color: $ink-strong; text-decoration: none; cursor: pointer;
+  svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+}
+.btn:first-child { background: $accent; border-color: $accent; color: #fff; }
+.btn-quiet { color: $muted; }
+.btn.is-done { color: $accent; border-color: $accent; }
+@media (hover: hover) {
+  .btn:hover { border-color: $accent; color: $accent; }
+  .btn:first-child:hover { background: $accent-deep; color: #fff; }
+}
+.facts { font-size: 0.86rem; color: $muted; margin: 0; }
+.facts a { color: $muted; }
+
+.more-link { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; font-size: 0.9rem; margin: 0.7rem 0 0; }
+.more-link a { font-weight: 500; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-size: 0.9rem; margin: 0 0 0.5rem; }
+
+// Folding rows: one rule-separated list of sections that open in place.
+.fold-bar { display: flex; justify-content: flex-end; margin: -2.1rem 0 0.4rem; }
+.fold-all { background: none; border: 0; padding: 0.3rem 0; font: 500 0.84rem $font-family-sans-serif; color: $accent; cursor: pointer; }
+details.fold { border-bottom: 1px solid $rule-soft; }
+details.fold:first-of-type, .fold-bar + details.fold { border-top: 1px solid $rule; }
+details.fold > summary {
+  cursor: pointer; list-style: none; position: relative;
+  padding: 0.8rem 2rem 0.8rem 0; font-weight: 500; color: $ink-strong;
+  &::-webkit-details-marker { display: none; }
+  &::after { @extend %chev; position: absolute; right: 0.4rem; top: 1.15rem; color: $muted; margin: 0; }
+}
+details.fold[open] > summary::after { transform: rotate(45deg); }
+@media (hover: hover) { details.fold > summary:hover { color: $accent; } }
+.fold-body { padding: 0 0 1rem; font-size: 0.95rem; }
+.fold-body > :last-child { margin-bottom: 0; }
+.fold-body .iconlinks { margin-top: 0.4rem; }
+details.fold + h3, .panel > h3 { margin-top: 1.8rem; }
+
+// CV rows: a narrow date column and the entry
+.cv-list { list-style: none; padding: 0; margin: 0.4rem 0 0.8rem; }
+.cv-list li { display: grid; grid-template-columns: 7.2rem 1fr; gap: 0 1rem; padding: 0.45rem 0; font-size: 0.93rem; }
+.cv-when { color: $muted; font-size: 0.85rem; font-variant-numeric: tabular-nums; padding-top: 0.1rem; }
+.cv-what strong { display: block; font-weight: 600; color: $ink-strong; }
+@media (max-width: 560px) {
+  .cv-list li { grid-template-columns: 1fr; }
+  .cv-when { padding: 0; }
+}
+
+// Research: section tabs. Without JavaScript all panels show in order and
+// the tab row works as a list of jump links.
+.tabs {
+  display: flex; gap: 0.25rem; overflow-x: auto; scrollbar-width: none;
+  border-bottom: 1px solid $rule; margin: 1.4rem 0 1.3rem;
+  background: $paper;
+  &::-webkit-scrollbar { display: none; }
+}
+.tabs a {
+  flex: 0 0 auto; padding: 0.65rem 0.75rem 0.6rem; margin-bottom: -1px;
+  border-bottom: 2px solid transparent; color: $muted; text-decoration: none;
+  font-size: 0.93rem; font-weight: 500; white-space: nowrap;
+}
+.tabs a:first-child { padding-left: 0; }
+.tabs a[aria-selected="true"] { color: $ink-strong; border-bottom-color: $accent; }
+@media (hover: hover) { .tabs a:hover { color: $accent; } }
+.tab-n { font-weight: 400; font-size: 0.8rem; color: $muted; margin-left: 0.15rem; }
+.panel { scroll-margin-top: 4rem; }
+.js-tabs .panel[hidden] { display: none; }
+
+.js-tabs .panel > section.level2 > h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.js-tabs .panel > section.level2 > h2 + * { margin-top: 0; }
+
+// Papers tools row: search and filter together
+.papers-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+.papers-tools .papers-search { margin: 0; flex: 1 1 220px; }
+.papers-tools .filter { margin: 0; }
+.papers-foot { margin-top: 1.2rem; }
+
+// Cite button next to each paper's DOI
+.rec-links { display: flex; gap: 0.9rem; align-items: baseline; }
+button.cite {
+  background: none; border: 0; padding: 0; cursor: pointer;
+  font: inherit; font-size: inherit; color: $accent; border-bottom: 1px dotted currentColor;
+}
+button.cite.is-done { color: $muted; border-bottom-color: transparent; }
+
+// The demo inside a fold on Teaching
+details.fold.try { margin-top: 0; }
+details.fold.try .ct { margin: 0.2rem 0 0; }
+
+// Hide the old decorative disc on the active nav link; use weight and an
+// underline instead, which also reads as current on a phone menu.
+.navbar .navbar-nav .nav-link.active::before { display: none; }
+.navbar .navbar-nav .nav-link.is-current { color: $ink-strong !important; font-weight: 500; text-decoration: underline; text-decoration-color: $accent; text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+
+@media print {
+  .tabs, .fold-bar, .actions, .papers-tools { display: none !important; }
+  .panel[hidden] { display: block !important; }
+  details.fold > .fold-body { display: block; }
+}
+main.content { min-width: 0; width: 100%; }
+.tabs { max-width: 100%; }
+// Papers: tighter records now that each carries a Cite action.
+.rec { padding: 0.8rem 0 0.75rem; }
+.rec-title { font-size: 1rem; }
+.rec-venue { margin: 0 0 0.25rem; }
+.rec-links { margin: 0; gap: 1rem; }
+.rec-links a { margin-right: 0; }
+.rec-body > :last-child { margin-bottom: 0; }
+.tabs { scroll-margin-top: 4.5rem; }
