@@ -1,5 +1,5 @@
 ---
-title: "The Tyranny of the Default"
+title: "The tyranny of the default"
 description: "The option you never chose is often the one you end up with. Defaults quietly shape huge decisions."
 author: "Mesfin Genie"
 date: "2026-07-09"

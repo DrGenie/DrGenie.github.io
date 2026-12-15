@@ -1,5 +1,5 @@
 ---
-title: "The Allais Paradox and What It Reveals about Rational Choice"
+title: "The Allais paradox and what it reveals about rational choice"
 description: "A famous pair of choices that most people get 'wrong' by the standard model. The Allais paradox shows why the independence axiom is hard to keep."
 author: "Mesfin Genie"
 date: "2026-06-04"

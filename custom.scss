@@ -1052,7 +1052,7 @@ details.more > summary {
   &::after { content: " +"; color: $muted; }
 }
 details.more[open] > summary::after { content: " \2212"; }
-details.more[open] > summary { margin-bottom: 0.9rem; }
+details.more[open] > summary { margin-bottom: 1.1rem; }
 @media (hover: hover) { details.more > summary:hover { border-color: $accent; } }
 
 // ---------------------------------------------------------------------------
@@ -1280,3 +1280,118 @@ main.content { min-width: 0; width: 100%; }
 .rec-links a { margin-right: 0; }
 .rec-body > :last-child { margin-bottom: 0; }
 .tabs { scroll-margin-top: 4.5rem; }
+
+// ---------------------------------------------------------------------------
+// 25. Essays: set like a magazine column
+// ---------------------------------------------------------------------------
+body.essay {
+  main.content { max-width: 736px; }
+  .quarto-categories { display: none !important; }
+  #title-block-header { margin-bottom: 2rem; padding-bottom: 1.3rem; border-bottom: 1px solid $rule; }
+  h1.title { font-size: clamp(2rem, 1.5rem + 2.2vw, 2.75rem); line-height: 1.1; max-width: 20ch; margin-bottom: 1.1rem; }
+  #title-block-header .description {
+    display: block !important; font-family: $font-family-serif; font-style: italic; font-weight: 400;
+    font-size: 1.2rem; line-height: 1.5; color: $muted; max-width: 52ch; margin: 0 0 1.1rem;
+  }
+  .quarto-title-meta {
+    display: flex !important; flex-wrap: wrap; gap: 0.2rem 1.1rem; margin: 0 !important;
+    font-size: 0.86rem; color: $muted; grid-template-columns: none !important;
+  }
+  .quarto-title-meta > div:first-child { display: none; }       // author: it is always me
+  .quarto-title-meta-heading { display: none; }
+  .quarto-title-meta-contents p { margin: 0; }
+  .quarto-title-meta .em-topic a { color: $accent; font-weight: 500; text-decoration: none; }
+  .rt { display: none; }
+
+  main.content > p, main.content > section > p, main.content li {
+    font-family: $font-family-serif; font-size: 1.14rem; line-height: 1.72; color: #22262b;
+  }
+  main.content > p { margin-bottom: 1.25em; }
+  main.content > p:first-of-type::first-letter {
+    float: left; font-family: $font-family-serif; font-weight: 600; color: $accent;
+    font-size: 3.55em; line-height: 0.86; margin: 0.08em 0.1em 0 0;
+  }
+  main.content h2 { font-size: 1.4rem; margin-top: 2.2rem; }
+  main.content blockquote {
+    border: 0; margin: 1.8rem 0; padding: 0 0 0 1.2rem; border-left: 3px solid $accent;
+    font-family: $font-family-serif; font-size: 1.3rem; line-height: 1.45; color: $ink-strong;
+  }
+
+  // References fold
+  details.refs { margin: 2rem 0 0; border-top: 1px solid $rule; font-size: 0.88rem; color: $muted; }
+  details.refs > summary { cursor: pointer; list-style: none; padding: 0.7rem 0; font-weight: 500; color: $ink;
+    &::-webkit-details-marker { display: none; } &::after { @extend %chev; color: $muted; } }
+  details.refs[open] > summary::after { transform: rotate(45deg); }
+  details.refs p { font-family: $font-family-sans-serif !important; font-size: 0.88rem !important; line-height: 1.6 !important; }
+  details.refs p::first-letter { all: unset; }
+
+  // Share row: quieter, icon and word
+  .share { margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid $rule; }
+  .share-label { font-size: 0.82rem; color: $muted; margin: 0 0 0.6rem; }
+  .share-row { gap: 0.4rem !important; }
+  .share-btn { font-size: 0.84rem !important; padding: 0.4rem 0.7rem !important; border-radius: 999px !important; min-height: 36px; }
+
+  // Author note
+  .byline { display: grid; grid-template-columns: 56px 1fr; gap: 0.9rem; align-items: start; margin: 2rem 0 0; padding: 1.1rem 1.2rem; background: $tint; border-radius: 8px; }
+  .byline img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+  .byline p { margin: 0 0 0.35rem; font-size: 0.9rem; line-height: 1.55; font-family: $font-family-sans-serif; }
+  .byline p:last-child { margin: 0; }
+  .byline strong { color: $ink-strong; }
+
+  // Keep reading: three titles with their one-line summary
+  .keep { margin-top: 2.4rem; }
+  .keep h2 { font-size: 1.15rem; margin: 0 0 0.4rem; }
+  .keep-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid $rule; }
+  .keep-list li { padding: 0.85rem 0; border-bottom: 1px solid $rule-soft; font-family: $font-family-sans-serif; font-size: 1rem; }
+  .keep-list a { font-family: $font-family-serif; font-weight: 600; font-size: 1.08rem; color: $ink-strong; text-decoration: none; }
+  .keep-list span { display: block; font-size: 0.88rem; color: $muted; margin-top: 0.2rem; line-height: 1.5; }
+  @media (hover: hover) { .keep-list a:hover { color: $accent; } }
+}
+@media (max-width: 560px) {
+  body.essay main.content > p, body.essay main.content li { font-size: 1.06rem; }
+  body.essay #title-block-header .description { font-size: 1.08rem; }
+}
+
+// Essays index
+.es-tools { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; align-items: center; margin: 1.2rem 0 0.4rem; }
+.es-chips { display: none; flex-wrap: wrap; gap: 0.4rem; }
+.js-es .es-chips { display: flex; }
+.es-chips button {
+  font: 500 0.86rem $font-family-sans-serif; color: $ink; background: $paper; cursor: pointer;
+  border: 1px solid $rule; border-radius: 999px; padding: 0.35rem 0.8rem; min-height: 36px;
+  span { color: $muted; font-weight: 400; margin-left: 0.15rem; }
+  &[aria-pressed="true"] { background: $accent; border-color: $accent; color: #fff; span { color: rgba(255,255,255,0.75); } }
+}
+#es-search { display: none; flex: 1 1 200px; max-width: 260px; min-height: 38px; padding: 0.4rem 0.7rem; border: 1px solid $rule; border-radius: 6px; font: 0.9rem $font-family-sans-serif; }
+.js-es #es-search { display: block; }
+#es-search:focus { outline: none; border-color: $accent; }
+.es-list { list-style: none; padding: 0; margin: 0.8rem 0 0; border-top: 1px solid $rule; }
+.es { padding: 1.05rem 0 1rem; border-bottom: 1px solid $rule-soft; }
+.es-title { font-family: $font-family-serif; font-weight: 600; font-size: 1.22rem; line-height: 1.3; color: $ink-strong; text-decoration: none; }
+@media (hover: hover) { .es-title:hover { color: $accent; } }
+.es-desc { margin: 0.3rem 0 0.35rem; font-size: 0.95rem; line-height: 1.55; color: $ink; max-width: 62ch; }
+.es-meta { display: flex; gap: 1rem; margin: 0; font-size: 0.8rem; color: $muted; }
+.es-meta span:last-child { color: $accent; }
+.feed-hidden { display: none !important; }
+
+// Feature link (ECON3111 lab)
+a.feature {
+  display: grid; gap: 0.3rem; margin: 1.1rem 0 1rem; padding: 1.1rem 1.25rem;
+  border: 1px solid $rule; border-left: 4px solid $accent; border-radius: 8px; text-decoration: none; color: $ink;
+}
+.feature-k { font-family: $font-family-serif; font-weight: 600; font-size: 1.15rem; color: $ink-strong; }
+.feature-t { font-size: 0.93rem; line-height: 1.55; max-width: 60ch; }
+.feature-go { font-size: 0.88rem; font-weight: 500; color: $accent; }
+.feature-go::after { @extend %chev; transform: rotate(-45deg); margin-left: 0.35em; }
+@media (hover: hover) { a.feature:hover { border-color: $accent; } a.feature:hover .feature-k { color: $accent; } }
+body.essay details.refs { margin-bottom: 0; } body.essay details.refs:not([open]) + * { margin-top: 0; }
+.es-lead { display: grid; grid-template-columns: 46% 1fr; gap: 0.4rem 1.4rem; align-items: center; margin: 1.4rem 0 1.6rem; text-decoration: none; color: $ink; }
+.es-lead img { grid-row: 1 / span 3; width: 100%; height: auto; border-radius: 6px; display: block; }
+.es-lead-k { font-size: 0.8rem; font-weight: 500; color: $accent; align-self: end; }
+.es-lead-t { font-family: $font-family-serif; font-weight: 600; font-size: 1.45rem; line-height: 1.2; color: $ink-strong; }
+.es-lead-d { font-size: 0.95rem; line-height: 1.55; color: $muted; align-self: start; }
+@media (hover: hover) { .es-lead:hover .es-lead-t { color: $accent; } }
+@media (max-width: 600px) { .es-lead { grid-template-columns: 1fr; } .es-lead img { grid-row: auto; margin-bottom: 0.5rem; } }
+.es-lead[hidden] { display: none; }
+body.essay .quarto-title { margin-bottom: 0.9rem; }
+body.essay .quarto-title-meta-contents p, body.essay .quarto-title-meta .date { font-size: inherit !important; }

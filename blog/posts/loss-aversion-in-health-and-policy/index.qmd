@@ -1,5 +1,5 @@
 ---
-title: "Loss Aversion in Health, Pricing, and Public Policy"
+title: "Loss aversion in health, pricing and public policy"
 description: "Losses tend to loom larger than equivalent gains. That simple asymmetry reshapes how people value treatments, prices, and policies."
 author: "Mesfin Genie"
 date: "2026-06-18"

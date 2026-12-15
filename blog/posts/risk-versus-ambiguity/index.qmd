@@ -1,5 +1,5 @@
 ---
-title: "Risk versus Ambiguity: Why Unknown Probabilities Change Decisions"
+title: "Risk versus ambiguity: why unknown probabilities change decisions"
 description: "Risk is when the odds are known. Ambiguity is when they are not. People treat the two very differently, and it matters for new health technologies."
 author: "Mesfin Genie"
 date: "2026-06-11"

@@ -1,5 +1,5 @@
 ---
-title: "The Power of Free"
+title: "The power of free"
 description: "Why 'free' is not just a low price. It changes how we decide, sometimes against our own interest."
 author: "Mesfin Genie"
 date: "2026-07-14"

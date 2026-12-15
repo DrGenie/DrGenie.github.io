@@ -1,5 +1,5 @@
 ---
-title: "The Ellsberg Paradox, Ambiguity Aversion, and New Health Technologies"
+title: "The Ellsberg paradox, ambiguity aversion and new health technologies"
 description: "People prefer a bet with known odds to an equivalent bet with unknown odds. The Ellsberg paradox shows why, and why it matters for new technologies."
 author: "Mesfin Genie"
 date: "2026-05-28"

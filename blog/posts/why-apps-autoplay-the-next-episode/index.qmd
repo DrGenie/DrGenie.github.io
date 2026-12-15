@@ -1,5 +1,5 @@
 ---
-title: "Why Your Apps Autoplay the Next Episode"
+title: "Why your apps autoplay the next episode"
 description: "The attention economy is built on removing tiny frictions and adding them where it wants you to stay."
 author: "Mesfin Genie"
 date: "2026-07-04"

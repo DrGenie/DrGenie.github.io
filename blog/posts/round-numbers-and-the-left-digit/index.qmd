@@ -1,5 +1,5 @@
 ---
-title: "Why 19,998 Feels Cheaper Than 20,000"
+title: "Why 19,998 feels cheaper than 20,000"
 description: "A tiny change in a number can produce a large change in how it feels. Blame the left-most digit."
 author: "Mesfin Genie"
 date: "2026-06-30"

@@ -1,15 +1,21 @@
 ---
 title: "Essays"
-description: "Short pieces on why we choose the way we do: everyday behavioural economics, health decisions, and how preference research works."
+description: "Short essays on why we choose the way we do: everyday behavioural economics, health decisions, and how preference research works."
 listing:
+  id: feed
   contents: posts
-  type: default
+  type: custom
+  template: _feed.ejs
   sort: "date desc"
-  fields: [date, title, description, reading-time]
-  date-format: "MMMM YYYY"
   feed: true
-  categories: false
-  sort-ui: false
-  filter-ui: false
-  page-size: 100
+  page-size: 200
 ---
+
+```{=html}
+<p class="lede">Short pieces on why we choose the way we do, written for people who are not economists. Most take two or three minutes. New ones also go out by <a href="/blog/index.xml">RSS</a>.</p>
+```
+
+{{< include _list.qmd >}}
+
+::: {#feed .feed-hidden}
+:::
