@@ -40,7 +40,7 @@ before rather than after.
 - [eMANDEVAL](/tools/emandeval/), which puts the preference estimates in front of people designing policy.
 - A study protocol for the uptake analysis across Australia and international comparators.
 
-See [papers](/publications/) for the published work.
+See [papers](/research/#papers) for the published work.
 
 ```{=html}
 </details>

@@ -1,61 +1,179 @@
 ---
 title: "Research"
-description: "Measuring what patients and the public value in healthcare, how they process the information they are given, and what follows for policy."
+description: "Preference research in health: discrete choice experiments, eye tracking, decision tools, papers, grants and talks by Mesfin Genie."
 ---
 
-Three strands, and they feed each other. The first measures preferences. The
-second asks whether the measurement is picking up what we claim it is. The third
-takes whatever survives the first two and puts it in front of someone who has a
-decision to make.
+```{=html}
+<p class="lede">I measure what patients and the public value in healthcare, test whether the measurement holds up, and build the results into tools for people who make decisions.</p>
 
-## Preferences and behavioural economics
+<nav class="tabs" role="tablist" aria-label="Research sections">
+<a role="tab" href="#overview" id="tab-overview" aria-controls="overview">Overview</a>
+<a role="tab" href="#papers" id="tab-papers" aria-controls="papers">Papers <span class="tab-n">43</span></a>
+<a role="tab" href="#tools" id="tab-tools" aria-controls="tools">Tools <span class="tab-n">5</span></a>
+<a role="tab" href="#grants" id="tab-grants" aria-controls="grants">Grants and talks</a>
+</nav>
+```
 
-Discrete choice experiments across organ transplantation, diabetes, prostate
-cancer, dementia, loneliness, telehealth, medical devices, health workforce and
-vaccination. The recurring interest is in where observed choices depart from the
-standard model: heterogeneity that is not noise, inconsistency that is not error,
-and equity concerns that a simple sum of individual utilities cannot represent.
+::: {#overview .panel role="tabpanel" aria-labelledby="tab-overview"}
 
-[Read more](/research/projects/health-preferences-dce/)
+## Overview {#h-overview}
 
-## Attention and information processing
+Three strands that feed each other: measure preferences, check that the
+measurement captures what we claim, then put what survives in front of someone
+with a decision to make.
 
-A choice model assumes people read the alternatives. Eye tracking says they often
-do not, and that what they skip is patterned rather than random. Attribute order
-alone moves estimates. This strand brings process evidence into preference
-measurement, so that a coefficient can be read alongside evidence about whether
-anyone looked at the attribute it belongs to.
+```{=html}
+<details class="fold">
+<summary>Preferences and behavioural economics</summary>
+<div class="fold-body">
+<p>Choice experiments in organ transplantation, diabetes, prostate cancer, dementia, loneliness, telehealth, medical devices, the health workforce and vaccination. I am most interested in where choices depart from the standard model: heterogeneity that is not noise, and equity concerns that a sum of individual utilities cannot represent.</p>
+<p><a href="/research/projects/health-preferences-dce/">The programme</a></p>
+</div>
+</details>
 
-[Read more](/research/projects/eye-tracking-attribute-ordering/)
+<details class="fold">
+<summary>Attention and information processing</summary>
+<div class="fold-body">
+<p>A choice model assumes people read the options. Eye tracking shows they often do not, and that what they skip follows a pattern. Attribute order alone moves the estimates. This strand reads each coefficient alongside evidence on whether anyone looked at the attribute.</p>
+<p><a href="/research/projects/eye-tracking-attribute-ordering/">Attribute ordering and attention</a></p>
+</div>
+</details>
 
-## Measurement, outcomes and policy
+<details class="fold">
+<summary>Measurement, outcomes and policy</summary>
+<div class="fold-body">
+<p>Economic evaluation, outcome measures, and decision tools that carry the estimates to the person deciding.</p>
+<p><a href="/research/projects/decision-support-tools/">Decision-support tools</a></p>
+</div>
+</details>
+```
 
-Whether the outcomes we measure are the ones people care about, and whether the
-evidence reaches the person deciding. In practice this means economic evaluation,
-outcome measure development, and building decision-support tools that carry the
-estimates rather than summarising them in a report nobody opens.
-
-[Read more](/research/projects/decision-support-tools/)
-
-## Projects
+### Projects
 
 ```{=html}
 <ul class="plain-list">
-<li><a href="/research/projects/mandeval/">MandEval</a>, the effects and side effects of Australia's COVID-19 vaccine mandates, and what mandate designs the public will accept.</li>
-<li><a href="/research/projects/fetp-india/">FETP business case</a>, scaling field-epidemiology training, with the World Bank.</li>
-<li><a href="/research/projects/eye-tracking-attribute-ordering/">Attribute ordering and attention</a>, what moves when you reorder a choice task.</li>
-<li><a href="/research/projects/health-preferences-dce/">Health preferences</a>, the choice experiment programme across clinical areas.</li>
-<li><a href="/research/projects/decision-support-tools/">Decision-support tools</a>, turning estimates into instruments.</li>
+<li><a href="/research/projects/mandeval/">MandEval</a><span class="pl-meta">Effects of Australia's COVID-19 vaccine mandates, and which designs the public accepts</span></li>
+<li><a href="/research/projects/fetp-india/">FETP business case</a><span class="pl-meta">Scaling up field epidemiology training in India, with the World Bank</span></li>
+<li><a href="/research/projects/eye-tracking-attribute-ordering/">Attribute ordering and attention</a><span class="pl-meta">What moves when you reorder a choice task</span></li>
+<li><a href="/research/projects/health-preferences-dce/">Health preferences</a><span class="pl-meta">Choice experiments across clinical areas</span></li>
 </ul>
+<p class="more-link"><a href="/research/impact/">Impact</a> <a href="/research/data-and-code/">Data and code</a></p>
 ```
 
-## Also here
+:::
+
+::: {#papers .panel role="tabpanel" aria-labelledby="tab-papers"}
+
+## Papers {#h-papers}
+
+{{< include _papers.qmd >}}
+
+:::
+
+::: {#tools .panel role="tabpanel" aria-labelledby="tab-tools"}
+
+## Tools {#h-tools}
+
+Each tool turns a study's estimates into something you can use: change the
+assumptions and see what follows. They run in your browser and send nothing
+anywhere.
 
 ```{=html}
-<ul class="plain-list">
-<li><a href="/research/impact/">Impact</a>, where the work has been used.</li>
-<li><a href="/research/data-and-code/">Data and code</a>, public repositories.</li>
-<li><a href="/grants/">Grants</a>, funded programmes.</li>
-<li><a href="/publications/">Papers</a>, the full list.</li>
+<ul class="tools">
+<li class="tool">
+<p class="tool-name"><a href="/dementia-support-choices/">Dementia Support Choices</a></p>
+<p class="tool-line">Which dementia support programmes people would use, and what makes the difference.</p>
+<details class="tool-more"><summary>Details</summary>
+<dl>
+<dt>What you can do</dt><dd>See what people value in support programmes, build a programme and get its predicted take-up, compare programmes, and answer the survey's own questions. Includes a section for families.</dd>
+<dt>Built from</dt><dd>A choice experiment with 264 Australian adults choosing support for a relative living with dementia.</dd>
+<dt>For</dt><dd>Service planners, providers, families and carers.</dd>
+</dl>
+</details>
+</li>
+<li class="tool">
+<p class="tool-name"><a href="/eMANDEVA-DecisionAid-V18/">eMANDEVAL Future</a></p>
+<p class="tool-line">How a vaccine mandate design changes public support, lives saved and cost.</p>
+<details class="tool-more"><summary>Details</summary>
+<dl>
+<dt>What you can do</dt><dd>Assemble a mandate (who it covers, exemptions, what happens if you decline) and compare designs for Australia, France and Italy.</dd>
+<dt>Built from</dt><dd>Choice experiments in the MandEval programme, funded by the Medical Research Future Fund. <a href="/tools/emandeval/">About the tool</a></dd>
+<dt>For</dt><dd>Public health policymakers and researchers.</dd>
+</dl>
+</details>
+</li>
+<li class="tool">
+<p class="tool-name"><a href="/LonelyLessDCE/">LonelyLess</a></p>
+<p class="tool-line">Take-up, costs and benefits of programmes that reduce loneliness in older Australians.</p>
+<details class="tool-more"><summary>Details</summary>
+<dl>
+<dt>What you can do</dt><dd>Design a programme and see predicted take-up, willingness to pay, and costs against health and economic outcomes.</dd>
+<dt>Built from</dt><dd>The choice experiment in <a href="https://doi.org/10.1016/j.healthpol.2026.105587">Feeling lonely?</a> (Health Policy, 2026) and Australian cost data. A technical appendix lists sources and assumptions.</dd>
+<dt>For</dt><dd>Governments and health planners.</dd>
+</dl>
+</details>
+</li>
+<li class="tool">
+<p class="tool-name"><a href="/STEPS-FETP-DecisionAid-V20/">STEPS</a></p>
+<p class="tool-line">Planning the scale-up of field epidemiology training in India within a budget.</p>
+<details class="tool-more"><summary>Details</summary>
+<dl>
+<dt>What you can do</dt><dd>Vary programme design and scale; see stakeholder support, cost per cohort and a national simulation; export scenarios.</dd>
+<dt>Built from</dt><dd>A stakeholder choice experiment, cost templates and epidemiological multipliers, for a World Bank business case. <a href="/tools/steps/">About the tool</a></dd>
+<dt>For</dt><dd>Policymakers and partners planning FETP scale-up.</dd>
+</dl>
+</details>
+</li>
+<li class="tool">
+<p class="tool-name"><a href="/farming-bca-tool-v19/">SOIL CRC Benefit-Cost Analysis Tool</a></p>
+<p class="tool-line">Whether a farm trial treatment, such as a soil amendment, pays for itself.</p>
+<details class="tool-more"><summary>Details</summary>
+<dl>
+<dt>What you can do</dt><dd>Upload a trial workbook and get net present value, benefit-cost ratio, return on investment and sensitivity analysis against the control.</dd>
+<dt>Built with</dt><dd>Soil CRC. Project lead and publisher: Dr Frank Wogbe Agbola. Version 2026.19. <a href="/tools/soil-crc-bca/">About the tool</a></dd>
+<dt>For</dt><dd>Researchers and partners evaluating production trials.</dd>
+</dl>
+</details>
+</li>
 </ul>
+<p class="note">Free to use, including in teaching and policy work. If a tool informs something you publish, cite the underlying study. Code is on <a href="https://github.com/DrGenie">GitHub</a>. None of the tools is clinical advice.</p>
 ```
+
+:::
+
+::: {#grants .panel role="tabpanel" aria-labelledby="tab-grants"}
+
+## Grants and talks {#h-grants}
+
+### Grants
+
+```{=html}
+<ul class="cv-list">
+<li><span class="cv-when">2023 to 2025</span><span class="cv-what"><strong>MandEval</strong>Effectiveness and consequences of Australia's COVID-19 vaccine mandates. Medical Research Future Fund, MRF2019107. University of Newcastle share A$808,440 of a programme award of A$4,754,183. <a href="https://www.grants.gov.au/Ga/Show/57849742-1674-4b10-b75a-47d575e5d430">Grant record</a></span></li>
+<li><span class="cv-when">2025</span><span class="cv-what"><strong>Scaling up FETP in India</strong>Business case commissioned by the World Bank Group (IBRD). $416,000. <a href="/research/projects/fetp-india/">Project</a></span></li>
+</ul>
+<details class="fold">
+<summary>Travel awards <span class="sec-n">3</span></summary>
+<div class="fold-body">
+<ul class="cv-list">
+<li><span class="cv-when">2019</span><span class="cv-what">American Society of Health Economists, with the NIA-funded Center on the Demography and Economics of Health and Aging, Stanford University</span></li>
+<li><span class="cv-when">2017</span><span class="cv-what">Novartis Travel Grant</span></li>
+<li><span class="cv-when">2017</span><span class="cv-what">Royal Economic Society Conference Grant</span></li>
+</ul>
+</div>
+</details>
+```
+
+### Recent talks
+
+```{=html}
+<ul class="cv-list">
+<li><span class="cv-when">Oct 2026</span><span class="cv-what"><strong>Preferences for dementia support programmes in Australia; Quantum choice model</strong>International Academy of Health Preference Research, Duke-NUS, Singapore</span></li>
+<li><span class="cv-when">Jul 2026</span><span class="cv-what"><strong>Attribute ordering, attention and choice in a discrete choice experiment</strong>International Conference on Choice Modelling, Gold Coast</span></li>
+<li><span class="cv-when">Jun 2026</span><span class="cv-what"><strong>Choice modelling and vaccine policy research</strong>Communicable Diseases and Immunisation Conference, Melbourne</span></li>
+<li><span class="cv-when">May 2026</span><span class="cv-what"><strong>Choosing with concern for the worse-off</strong>ISPOR 2026, Philadelphia. Poster</span></li>
+</ul>
+<p class="note">Published conference abstracts are listed under Papers. To invite a talk, <a href="mailto:mesfin.genie@newcastle.edu.au">email me</a>.</p>
+```
+
+:::

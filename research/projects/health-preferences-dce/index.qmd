@@ -38,4 +38,4 @@ how choice tasks should be built.
 ## Related
 
 - [Attention and information processing](/research/projects/eye-tracking-attribute-ordering/)
-- [Papers](/publications/)
+- [Papers](/research/#papers)

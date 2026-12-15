@@ -1,30 +1,118 @@
 ---
 title: "Teaching"
-description: "Behavioural economics and health economics at the University of Newcastle."
+description: "Courses, open teaching material, research supervision and plain-language essays by Mesfin Genie, University of Newcastle."
 ---
 
-I teach behavioural economics and health economics. The courses use current
-research rather than textbook summaries of it, and each one makes students handle
-data at some point, because the gap between reading a coefficient and producing
-one is where the understanding is.
-
-## Courses
-
 ```{=html}
-<ul class="plain-list">
-<li><strong>ECON3111 Behavioural Economics</strong><span class="pl-meta">Lecturer and Course Coordinator, The University of Newcastle</span></li>
-<li><strong>ECON2112 Health Economics and Finance</strong><span class="pl-meta">Lecturer and Course Coordinator, The University of Newcastle</span></li>
-<li><strong>ECON3011 Introduction to Health Economics and Finance</strong><span class="pl-meta">Primary Course Coordinator, The University of Newcastle</span></li>
-</ul>
+<p class="lede">I teach behavioural and health economics with current research and real data, and supervise research students in preference measurement.</p>
+<p class="jump"><a href="#courses">Courses</a> <a href="#demo">Classroom demo</a> <a href="#supervision">Supervision</a> <a href="#essays">Essays</a></p>
 ```
 
-## Open teaching material
+## Courses {#courses}
 
-[Behavioural economics resources](/teaching/behavioural-economics/) from ECON3111
-are public, as is the [certainty effect](/blog/posts/why-99-does-not-feel-like-100/)
-explainer and its recorded webinar. Use it in your own teaching if it is useful; attribution is
-appreciated and permission is not required.
+```{=html}
+<ul class="cv-list">
+<li><span class="cv-when">ECON3111</span><span class="cv-what"><strong>Behavioural Economics</strong>Lecturer and Course Coordinator. <a href="/teaching/behavioural-economics/">Lecture slides and resources</a></span></li>
+<li><span class="cv-when">ECON2112</span><span class="cv-what"><strong>Health Economics and Finance</strong>Lecturer and Course Coordinator</span></li>
+<li><span class="cv-when">ECON3011</span><span class="cv-what"><strong>Introduction to Health Economics and Finance</strong>Primary Course Coordinator</span></li>
+</ul>
+<p class="note">The ECON3111 material and the <a href="/blog/posts/why-99-does-not-feel-like-100/">certainty effect</a> explainer, with its <a href="https://youtu.be/HO2qXJp-BFs">recorded webinar</a>, are free to use in your own teaching. Attribution is welcome.</p>
+```
 
-## Supervision
+## Classroom demo {#demo}
 
-See [research supervision](/supervision/).
+```{=html}
+<details class="fold try">
+<summary>Three questions that price your patience</summary>
+<div class="fold-body">
+<div class="ct" id="choice-task">
+  <div class="ct-frame">
+    <div id="ct-ask">
+      <p class="ct-q">Question <span id="ct-n">1</span> of 3</p>
+      <p class="ct-stem">Two clinics can see you. They are alike except for these two things. Which do you book?</p>
+      <div class="ct-grid">
+        <div class="ct-cell ct-head"><span class="visually-hidden">Attribute</span></div>
+        <div class="ct-cell ct-head">Clinic A</div>
+        <div class="ct-cell ct-head">Clinic B</div>
+        <div class="ct-cell ct-attr">Wait</div>
+        <div class="ct-cell ct-val">2 weeks</div>
+        <div class="ct-cell ct-val">6 weeks</div>
+        <div class="ct-cell ct-attr">Cost to you</div>
+        <div class="ct-cell ct-val" id="ct-bid">$80</div>
+        <div class="ct-cell ct-val">No cost</div>
+      </div>
+      <div class="ct-actions">
+        <span></span>
+        <button type="button" class="ct-pick" data-pick="A">Clinic A</button>
+        <button type="button" class="ct-pick" data-pick="B">Clinic B</button>
+      </div>
+      <div class="ct-dots" aria-hidden="true">
+        <span class="ct-dot"></span><span class="ct-dot"></span><span class="ct-dot"></span>
+      </div>
+    </div>
+    <div id="ct-out" class="ct-result" tabindex="-1" aria-live="polite">
+      <p class="ct-q">What your answers imply</p>
+      <p class="ct-answer" id="ct-answer"></p>
+      <div class="ct-figure">
+        <div class="ct-bar"><div class="ct-band" id="ct-band"></div></div>
+        <div class="ct-scale"><span>$0</span><span>$150</span><span>$300+</span></div>
+      </div>
+      <details class="au" style="margin-top:0.9rem">
+        <summary>How this works <span class="au-more">read more</span></summary>
+        <span class="au-full">Each question moved the price up or down depending on your last answer, so three choices bracket the point where you switch. A real discrete choice experiment does this across hundreds of people and six or seven attributes at once, and estimates the switching point rather than bracketing it.</span>
+      </details>
+      <button type="button" class="ct-restart" id="ct-restart">Start again</button>
+    </div>
+  </div>
+</div>
+</div>
+</details>
+```
+
+## Supervision {#supervision}
+
+I supervise PhD and Master's students in health economics, preference
+measurement, behavioural economics and applied econometrics, and I am open to
+new students.
+
+```{=html}
+<details class="fold">
+<summary>Current students <span class="sec-n">4</span></summary>
+<div class="fold-body">
+<ul class="plain-list">
+<li>Drivers of telehealth use in Australia, and how it reduces costs relative to in-person care<span class="pl-meta">PhD, principal supervisor</span></li>
+<li>Economic effects of climate change on agriculture in the Solomon Islands<span class="pl-meta">PhD, co-supervisor</span></li>
+<li>Economic modelling of crop drought resilience, using long-term trials in Australia<span class="pl-meta">PhD, co-supervisor</span></li>
+<li>Gendered ageism at work: menopause and female labour market participation<span class="pl-meta">PhD, co-supervisor</span></li>
+</ul>
+</div>
+</details>
+
+<details class="fold">
+<summary>Completed <span class="sec-n">3</span></summary>
+<div class="fold-body">
+<ul class="plain-list">
+<li>Health systems reform dynamics: implications for equity and efficiency<span class="pl-meta">PhD, co-supervisor, 2025</span></li>
+<li>Socio-economic and behavioural impacts of COVID-19 vaccine mandates: a scoping review<span class="pl-meta">MPhil, principal supervisor</span></li>
+<li>Impacts of influenza vaccine mandates on healthcare workers: a scoping review<span class="pl-meta">MPhil, principal supervisor</span></li>
+</ul>
+</div>
+</details>
+
+<details class="fold">
+<summary>Before you write to me</summary>
+<div class="fold-body">
+<p><strong>Name a question, not a field.</strong> "I want to work on health economics" tells me little. "Do patients in this setting weigh X against Y the way guidelines assume?" tells me whether I can help.</p>
+<p><strong>Say why me.</strong> Point to a paper or tool of mine and what you would do next with it.</p>
+<p><strong>Attach the evidence.</strong> CV with results, any publications, and English test results if relevant.</p>
+<p>Send it to <a href="mailto:mesfin.genie@newcastle.edu.au">mesfin.genie@newcastle.edu.au</a>. Admission and scholarships run through the University's <a href="https://www.newcastle.edu.au/research-and-innovation/graduate-research">research degree process</a>, on its own timetable.</p>
+</div>
+</details>
+```
+
+## Essays {#essays}
+
+Short pieces on behavioural economics and health decisions, written for
+non-economists. Students often start here.
+
+{{< include _essays.qmd >}}

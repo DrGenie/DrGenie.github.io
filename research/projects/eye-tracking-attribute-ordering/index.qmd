@@ -127,4 +127,4 @@ analysis of fixation data, is on [GitHub](https://github.com/DrGenie).
 ## Related
 
 - [Health preferences and behavioural economics](/research/projects/health-preferences-dce/)
-- [Papers](/publications/)
+- [Papers](/research/#papers)

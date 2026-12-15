@@ -48,4 +48,4 @@ methods section do not always survive that.
 ## Related
 
 - [Impact](/research/impact/)
-- [Tools](/tools/)
+- [Tools](/research/#tools)
