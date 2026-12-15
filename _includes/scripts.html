@@ -253,7 +253,7 @@
     ["mail",     "Email",    "mailto:?subject=" + et + "&body=" + eu]
   ];
 
-  var html = '<p class="share-label">Share this page</p><ul class="share-row">';
+  var html = '<p class="share-label">' + (document.body.classList.contains('essay') ? 'Share this essay' : 'Share this page') + '</p><ul class="share-row">';
   targets.forEach(function (t) {
     html += '<li><a class="share-btn" href="' + t[2] + '" rel="noopener noreferrer" target="_blank">' +
             ICON[t[0]] + '<span>' + t[1] + '</span></a></li>';
@@ -353,27 +353,46 @@
   tryNext(0);
 })();
 
-/* Post pages: reading time under the title, and three related pieces after the
-   share row, chosen from the same topic. Data comes from assets/posts.json. */
+/* Essays: topic and reading time beside the date, references folded, a short
+   author note with the ECON3111 lab, and three related essays with their
+   one-line summaries. Data comes from assets/posts.json. */
 (function () {
-  var main = document.querySelector("main"); var share = document.querySelector("[data-share]");
-  if (!main || !share || location.pathname.indexOf("/blog/posts/") === -1) return;
+  if (!document.body.classList.contains("essay")) return;
+  var main = document.querySelector("main"); if (!main) return;
+  var share = document.querySelector("[data-share]");
   var words = main.textContent.trim().split(/\s+/).length;
-  var mins = Math.max(1, Math.ceil(words / 200));
-  var meta = document.querySelector(".quarto-title-meta") || document.querySelector("#title-block-header");
-  if (meta) { var rt = document.createElement("p"); rt.className = "rt"; rt.textContent = mins + " min read"; meta.appendChild(rt); }
+  var meta = document.querySelector(".quarto-title-meta");
+  function add(cls, html) { if (!meta) return; var d = document.createElement("div"); d.className = cls; d.innerHTML = html; meta.appendChild(d); }
+  add("em-rt", Math.max(1, Math.ceil(words / 220)) + " min read");
+  Array.prototype.forEach.call(main.querySelectorAll("p"), function (p) {
+    var s = p.querySelector("strong");
+    if (s && p.firstElementChild === s && /^(key )?references?\.?$/i.test(s.textContent.trim())) {
+      var d = document.createElement("details"); d.className = "refs";
+      d.innerHTML = "<summary>References</summary>";
+      s.remove(); p.parentNode.insertBefore(d, p); d.appendChild(p);
+    }
+  });
   var slug = location.pathname.replace(/\/$/, "").split("/").pop();
+  var note = document.createElement("aside"); note.className = "byline";
+  note.innerHTML = '<img src="/assets/mesfin-genie-profile-square.webp" alt="" width="56" height="56" loading="lazy">' +
+    '<div><p><strong>Mesfin Genie</strong> is a health economist at the University of Newcastle, where he teaches behavioural economics.</p>' +
+    '<p>Students can try the experiments behind ideas like this in the <a href="/econ3111-lab/">ECON3111 Online Laboratory</a>. <a href="/blog/">More essays</a></p></div>';
+  if (share) share.parentNode.insertBefore(note, share.nextSibling);
   fetch("/assets/posts.json").then(function (r) { return r.json(); }).then(function (posts) {
     var me = posts.filter(function (p) { return p.slug === slug; })[0]; if (!me) return;
+    var key = me.topic.toLowerCase().replace(/\s+/g, "-");
+    add("em-topic", '<a href="/blog/?topic=' + key + '">' + me.topic + "</a>");
+    if (meta) meta.insertBefore(meta.lastChild, meta.children[1]);
     var same = posts.filter(function (p) { return p.slug !== slug && p.topic === me.topic; });
     var rest = posts.filter(function (p) { return p.slug !== slug && p.topic !== me.topic; });
-    var pick = same.concat(rest).slice(0, 3);
-    var h = '<h2>Keep reading</h2><ul class="plain-list">';
+    same.sort(function (a, b) { return Math.abs(new Date(a.date) - new Date(me.date)) - Math.abs(new Date(b.date) - new Date(me.date)); });
+    var pick = same.slice(0, 2).concat(rest.slice(0, 1));
+    var h = '<h2>Keep reading</h2><ul class="keep-list">';
     pick.forEach(function (p) {
-      h += '<li><a href="/blog/posts/' + p.slug + '/">' + p.title + '</a><span class="pl-meta">' + p.minutes + ' min read</span></li>';
+      h += '<li><a href="/blog/posts/' + p.slug + '/">' + p.title + '</a><span>' + p.description + '</span></li>';
     });
     var box = document.createElement("section"); box.className = "keep"; box.innerHTML = h + "</ul>";
-    share.parentNode.insertBefore(box, share.nextSibling);
+    note.parentNode.insertBefore(box, note.nextSibling);
   }).catch(function () {});
 })();
 
@@ -489,6 +508,44 @@
     a.classList.remove("active");
     if (sec !== null && h === sec) { a.classList.add("is-current"); a.setAttribute("aria-current", "page"); }
   });
+})();
+
+/* Essays index: topic chips and search. The address keeps the topic
+   (/blog/#everyday) so a link from an essay opens the right list. */
+(function () {
+  var list = document.getElementById("es-list"); if (!list) return;
+  document.body.classList.add("js-es");
+  var items = Array.prototype.slice.call(list.children);
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".es-chips button"));
+  var q = document.getElementById("es-search"), none = document.getElementById("es-none");
+  var topic = "all";
+  function run() {
+    var term = (q.value || "").trim().toLowerCase(), n = 0;
+    items.forEach(function (li) {
+      var ok = (topic === "all" || li.getAttribute("data-topic") === topic) && (!term || li.textContent.toLowerCase().indexOf(term) !== -1);
+      li.hidden = !ok; if (ok) n++;
+    });
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-t") === topic ? "true" : "false"); });
+    none.hidden = n !== 0;
+    // The newest essay is featured above the list while nothing is filtered.
+    var plain = topic === "all" && !term, lead = document.querySelector(".es-lead");
+    if (lead) { lead.hidden = !plain; if (plain && items[0]) items[0].hidden = true; }
+  }
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      topic = c.getAttribute("data-t");
+      history.replaceState(null, "", topic === "all" ? location.pathname : "?topic=" + topic);
+      run();
+    });
+  });
+  q.addEventListener("input", run);
+  function fromHash() {
+    var h = new URLSearchParams(location.search).get("topic") || location.hash.slice(1);
+    topic = chips.some(function (c) { return c.getAttribute("data-t") === h; }) ? h : "all";
+    run();
+  }
+  window.addEventListener("hashchange", fromHash);
+  fromHash();
 })();
 
 </script>

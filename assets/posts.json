@@ -210,7 +210,7 @@
  },
  {
   "slug": "the-power-of-free",
-  "title": "The Power of Free",
+  "title": "The power of free",
   "description": "Why 'free' is not just a low price. It changes how we decide, sometimes against our own interest.",
   "date": "2026-07-14",
   "categories": [
@@ -222,7 +222,7 @@
  },
  {
   "slug": "the-tyranny-of-the-default",
-  "title": "The Tyranny of the Default",
+  "title": "The tyranny of the default",
   "description": "The option you never chose is often the one you end up with. Defaults quietly shape huge decisions.",
   "date": "2026-07-09",
   "categories": [
@@ -235,7 +235,7 @@
  },
  {
   "slug": "why-apps-autoplay-the-next-episode",
-  "title": "Why Your Apps Autoplay the Next Episode",
+  "title": "Why your apps autoplay the next episode",
   "description": "The attention economy is built on removing tiny frictions and adding them where it wants you to stay.",
   "date": "2026-07-04",
   "categories": [
@@ -260,7 +260,7 @@
  },
  {
   "slug": "round-numbers-and-the-left-digit",
-  "title": "Why 19,998 Feels Cheaper Than 20,000",
+  "title": "Why 19,998 feels cheaper than 20,000",
   "description": "A tiny change in a number can produce a large change in how it feels. Blame the left-most digit.",
   "date": "2026-06-30",
   "categories": [
@@ -298,7 +298,7 @@
  },
  {
   "slug": "insurance-and-lottery-tickets",
-  "title": "Why People Buy Both Insurance and Lottery Tickets",
+  "title": "Why people buy both insurance and lottery tickets",
   "description": "The same person often buys insurance and a lottery ticket. Probability weighting explains how both can be attractive at once.",
   "date": "2026-06-25",
   "categories": [
@@ -324,7 +324,7 @@
  },
  {
   "slug": "loss-aversion-in-health-and-policy",
-  "title": "Loss Aversion in Health, Pricing, and Public Policy",
+  "title": "Loss aversion in health, pricing and public policy",
   "description": "Losses tend to loom larger than equivalent gains. That simple asymmetry reshapes how people value treatments, prices, and policies.",
   "date": "2026-06-18",
   "categories": [
@@ -349,7 +349,7 @@
  },
  {
   "slug": "risk-versus-ambiguity",
-  "title": "Risk versus Ambiguity: Why Unknown Probabilities Change Decisions",
+  "title": "Risk versus ambiguity: why unknown probabilities change decisions",
   "description": "Risk is when the odds are known. Ambiguity is when they are not. People treat the two very differently, and it matters for new health technologies.",
   "date": "2026-06-11",
   "categories": [
@@ -373,7 +373,7 @@
  },
  {
   "slug": "the-allais-paradox",
-  "title": "The Allais Paradox and What It Reveals about Rational Choice",
+  "title": "The Allais paradox and what it reveals about rational choice",
   "description": "A famous pair of choices that most people get 'wrong' by the standard model. The Allais paradox shows why the independence axiom is hard to keep.",
   "date": "2026-06-04",
   "categories": [
@@ -398,7 +398,7 @@
  },
  {
   "slug": "the-ellsberg-paradox",
-  "title": "The Ellsberg Paradox, Ambiguity Aversion, and New Health Technologies",
+  "title": "The Ellsberg paradox, ambiguity aversion and new health technologies",
   "description": "People prefer a bet with known odds to an equivalent bet with unknown odds. The Ellsberg paradox shows why, and why it matters for new technologies.",
   "date": "2026-05-28",
   "categories": [
