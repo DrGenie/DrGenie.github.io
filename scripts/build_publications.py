@@ -13,7 +13,7 @@ TOPIC = {"preference": "preferences", "public-health": "public-health", "other":
 OPEN_YEARS = 2
 
 def names(raw):
-    return [n.strip() for n in re.split(r";\s*", re.sub(r"</?strong>", "", raw or "")) if n.strip()]
+    return [n.strip() for n in re.split(r";\s*", re.sub(r"</?strong>", "", html.unescape(raw or ""))) if n.strip()]
 
 def authors(raw):
     n = names(raw)
