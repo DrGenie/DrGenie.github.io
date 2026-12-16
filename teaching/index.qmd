@@ -4,8 +4,8 @@ description: "Courses, open teaching material, research supervision and plain-la
 ---
 
 ```{=html}
-<p class="lede">I teach behavioural and health economics with current research and real data, and supervise research students in preference measurement.</p>
-<p class="jump"><a href="#courses">Courses</a> <a href="/econ3111-lab/">Online lab</a> <a href="#demo">Classroom demo</a> <a href="#supervision">Supervision</a> <a href="#essays">Essays</a></p>
+<p class="lede">I teach health economics and behavioural economics with current research and real data, and supervise research students in preference measurement. Both courses have their own websites, free to use on a phone or laptop.</p>
+<p class="jump"><a href="#courses">Courses</a> <a href="/econ2112-lab/">ECON2112 website</a> <a href="/econ3111-lab/">ECON3111 lab</a> <a href="#demo">Classroom demo</a> <a href="#supervision">Supervision</a> <a href="#essays">Essays</a></p>
 ```
 
 ## Courses {#courses}
@@ -13,14 +13,21 @@ description: "Courses, open teaching material, research supervision and plain-la
 ```{=html}
 <ul class="cv-list">
 <li><span class="cv-when">ECON3111</span><span class="cv-what"><strong>Behavioural Economics</strong>Lecturer and Course Coordinator. <a href="/econ3111-lab/">Online laboratory</a>, <a href="/teaching/behavioural-economics/">slides and resources</a></span></li>
-<li><span class="cv-when">ECON2112</span><span class="cv-what"><strong>Health Economics and Finance</strong>Lecturer and Course Coordinator</span></li>
+<li><span class="cv-when">ECON2112</span><span class="cv-what"><strong>Health Economics and Finance</strong>Lecturer and Course Coordinator, Semester 1, 2027. <a href="/econ2112-lab/">Course website and lab</a></span></li>
 <li><span class="cv-when">ECON3011</span><span class="cv-what"><strong>Introduction to Health Economics and Finance</strong>Primary Course Coordinator</span></li>
 </ul>
+<div class="features">
+<a class="feature" href="/econ2112-lab/">
+<span class="feature-k">ECON2112 Health Economics and Finance</span>
+<span class="feature-t">Weekly study guide, calculators for elasticity, QALYs, DALYs and cost-effectiveness, a podcast for every week, health news linked to each topic, and a revision quiz.</span>
+<span class="feature-go">Open the course website</span>
+</a>
 <a class="feature" href="/econ3111-lab/">
 <span class="feature-k">ECON3111 Online Laboratory</span>
-<span class="feature-t">Weekly simulations, experiments and short quizzes that put each lecture's ideas to work, with a short podcast episode for every week. Runs in the browser and on phones.</span>
+<span class="feature-t">Weekly simulations, experiments and short quizzes that put each lecture's ideas to work, with a short podcast episode for every week.</span>
 <span class="feature-go">Open the lab</span>
 </a>
+</div>
 <p class="note">The ECON3111 material and the <a href="/blog/posts/why-99-does-not-feel-like-100/">certainty effect</a> explainer, with its <a href="https://youtu.be/HO2qXJp-BFs">recorded webinar</a>, are free to use in your own teaching. Attribution is welcome.</p>
 ```
 

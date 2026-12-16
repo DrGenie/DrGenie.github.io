@@ -50,3 +50,15 @@ Always fence it:
     ```
 
 Unfenced indented HTML is parsed as a code block and prints as visible markup.
+
+## Essay questions and social posts
+
+Each essay has a line in `assets/engage.json`: the topic name (`concept`), an
+opening question (`hook`), the idea in one line (`takeaway`), a closing
+question (`ask`) and, where there is a real choice to make, a quick poll
+(`poll`). The site shows the poll before the essay and the closing question at
+the end, and the share buttons carry the opening question.
+
+To draw the cards and a full posting kit (carousels, captions, alt text, plan):
+
+    python3 scripts/make-social-cards.py --kit ../social-kit

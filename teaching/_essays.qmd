@@ -1,4 +1,4 @@
 ```{=html}
-<ul class="plain-list"><li><a href="/blog/posts/why-the-other-queue-always-moves-faster/">Why the other queue always moves faster</a></li><li><a href="/blog/posts/why-ten-thousand-steps/">Why ten thousand steps</a></li><li><a href="/blog/posts/why-you-keep-watching-a-bad-movie/">Why you keep watching a bad movie</a></li><li><a href="/blog/posts/why-you-tip-more-when-the-screen-asks/">Why you tip more when the screen asks</a></li><li><a href="/blog/posts/why-the-medium-popcorn-always-wins/">Why the medium popcorn always wins</a></li></ul>
-<p class="more-link"><a href="/blog/">All 35 essays</a></p>
+<ul class="plain-list"><li><a href="/blog/posts/ninety-percent-survive-or-ten-percent-die/">Ninety percent survive, or ten percent die</a></li><li><a href="/blog/posts/why-you-love-the-shelf-you-built/">Why you love the shelf you built</a></li><li><a href="/blog/posts/why-most-drivers-think-they-are-above-average/">Why most drivers think they are above average</a></li><li><a href="/blog/posts/why-the-diet-starts-on-monday/">Why the diet starts on Monday</a></li><li><a href="/blog/posts/why-tapping-your-card-feels-free/">Why tapping your card feels free</a></li></ul>
+<p class="more-link"><a href="/blog/">All 41 essays</a></p>
 ```
