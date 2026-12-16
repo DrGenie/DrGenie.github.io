@@ -1297,7 +1297,7 @@ body.essay {
     display: flex !important; flex-wrap: wrap; gap: 0.2rem 1.1rem; margin: 0 !important;
     font-size: 0.86rem; color: $muted; grid-template-columns: none !important;
   }
-  .quarto-title-meta > div:first-child { display: none; }       // author: it is always me
+  .quarto-title-meta > div:has(.quarto-title-meta-heading):not(:has(.date)) { display: none; }
   .quarto-title-meta-heading { display: none; }
   .quarto-title-meta-contents p { margin: 0; }
   .quarto-title-meta .em-topic a { color: $accent; font-weight: 500; text-decoration: none; }
@@ -1395,3 +1395,40 @@ body.essay details.refs { margin-bottom: 0; } body.essay details.refs:not([open]
 .es-lead[hidden] { display: none; }
 body.essay .quarto-title { margin-bottom: 0.9rem; }
 body.essay .quarto-title-meta-contents p, body.essay .quarto-title-meta .date { font-size: inherit !important; }
+
+// Essay poll and closing prompt
+body.essay .poll {
+  margin: -0.6rem 0 2rem; padding: 1.15rem 1.25rem 1.2rem; border-radius: 10px;
+  background: $accent-soft; border: 1px solid rgba(28, 90, 79, 0.14);
+}
+.poll-k, .yt-k { display: block; font: 600 0.78rem/1.4 $font-family-sans-serif !important; color: $accent; margin: 0 0 0.35rem; }
+body.essay .poll p.poll-k::first-letter { all: unset; }
+.poll-q { font-family: $font-family-serif !important; font-weight: 600; font-size: 1.16rem !important; line-height: 1.4 !important; color: $ink-strong; margin: 0 0 0.85rem; }
+.poll-q::first-letter { all: unset; }
+.poll-opts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.poll-opts button {
+  font: 500 0.92rem $font-family-sans-serif; color: $ink-strong; background: $paper; cursor: pointer;
+  border: 1px solid rgba(28, 90, 79, 0.28); border-radius: 8px; padding: 0.55rem 0.95rem; min-height: 44px; text-align: left;
+}
+@media (hover: hover) { .poll-opts button:hover { border-color: $accent; } }
+.poll-opts button[aria-pressed="true"] { background: $accent; border-color: $accent; color: #fff; }
+.poll.is-answered .poll-opts button[aria-pressed="false"] { opacity: 0.6; }
+.poll-r { margin: 0.9rem 0 0; font-family: $font-family-sans-serif !important; font-size: 0.95rem !important; line-height: 1.55 !important; color: $ink; }
+.poll-r::first-letter { all: unset; }
+.poll-r a { font-weight: 500; white-space: nowrap; }
+#main-start { display: block; scroll-margin-top: 1rem; }
+
+body.essay .your-turn { margin: 2.4rem 0 0; display: grid; gap: 0.9rem; }
+.your-turn p { margin: 0; font-family: $font-family-serif !important; font-size: 1.12rem !important; line-height: 1.5 !important; color: $ink-strong; }
+.your-turn p::first-letter { all: unset; }
+.yt-line { padding: 0 0 0 1rem; border-left: 3px solid $accent; }
+.yt-ask { padding: 1rem 1.2rem; background: $tint; border-radius: 10px; font-weight: 600; }
+body.essay .your-turn + .share { margin-top: 1.2rem; border-top: 0; padding-top: 0; }
+@media (max-width: 560px) { .poll-opts button { flex: 1 1 100%; } }
+.features { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; margin: 1.1rem 0 1rem; }
+.features a.feature { margin: 0; align-content: start; }
+@media (max-width: 640px) { .features { grid-template-columns: 1fr; } }
+body.essay .quarto-title-meta .em-topic { order: 1; }
+body.essay .quarto-title-meta > div:not(.em-topic):not(.em-rt) { order: 2; }
+body.essay .quarto-title-meta .em-rt { order: 3; }
+body.essay .quarto-title-meta p.date, body.essay .em-rt { font-size: 0.86rem !important; color: $muted; }

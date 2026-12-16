@@ -1,0 +1,48 @@
+---
+title: "Why you love the shelf you built"
+description: "The flat-pack bookshelf took three hours and one wobble. You would still not sell it for what it cost. Effort makes us value things more."
+image: /assets/social/why-you-love-the-shelf-you-built-og.png
+author: "Mesfin Genie"
+date: "2026-12-15"
+categories: [behavioural economics, everyday]
+---
+
+The bookshelf came in a flat box. It took three hours, one wrong panel, and
+a small argument. It still wobbles a little on the left. And you are oddly
+proud of it.
+
+Researchers named this the IKEA effect. In a set of experiments, people who
+assembled a storage box themselves were willing to pay noticeably more for
+it than people offered the same box ready-made. People who folded origami
+valued their own clumsy cranes almost as highly as experts' work, while
+others saw them as crumpled paper.
+
+The effect has a condition. It only works if you finish. People who started
+building and were stopped halfway did not value the result more. The pride
+comes from completing something, not just from effort.
+
+It explains some familiar things. Why a meal you cooked tastes better to you
+than to your guests. Why a team loves the plan it wrote and resists the one
+handed down. Why a cake mix that asks you to add a fresh egg can feel more
+like baking than one that needs only water.
+
+There is a useful side to this in health. People are more likely to stick to
+a plan they helped build than one given to them. A treatment plan, an
+exercise routine or a diet that the patient shaped, even a little, gets
+more commitment than an ideal plan from a leaflet. In my own field, asking
+people to make choices between real options does something similar: they
+engage more when the choice feels like theirs.
+
+There is also a warning. Because we overvalue what we made, we are slow to
+see its flaws. The business plan you wrote, the spreadsheet you built, the
+argument you constructed: all of them deserve one honest look from someone
+who did not make them.
+
+The shelf, though, can stay.
+
+**Key references.** Norton MI, Mochon D, Ariely D (2012). The IKEA effect:
+when labor leads to love. *Journal of Consumer Psychology* 22, 453-460.
+
+```{=html}
+<div class="share" data-share></div>
+```

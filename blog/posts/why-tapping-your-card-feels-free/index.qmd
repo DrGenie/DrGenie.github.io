@@ -1,0 +1,48 @@
+---
+title: "Why tapping your card feels free"
+description: "Handing over a fifty hurts a little. Tapping a card hurts much less. That small difference in pain changes how much people spend."
+image: /assets/social/why-tapping-your-card-feels-free-og.png
+author: "Mesfin Genie"
+date: "2026-12-12"
+categories: [behavioural economics, everyday]
+---
+
+Pay for dinner with a fifty dollar note and you feel it leave your hand. Pay
+by tapping your phone and you feel almost nothing. The bill is the same.
+The experience of paying is not.
+
+Economists call this the pain of paying. Spending money carries a small
+sting at the moment you part with it, and the sting depends on how visible
+the money is. Cash is very visible. You count it, you hand it over, you see
+how much is left. A card or a phone makes the money abstract, and the sting
+fades.
+
+That matters because the sting works as a brake. In one well-known study,
+people bidding for sold-out basketball tickets were told they would pay by
+credit card or by cash. The card group offered roughly twice as much. Same
+tickets, same people, different way of paying.
+
+You can see the same pattern in how businesses design payment. Casinos turn
+money into chips. Theme parks and festivals sell tokens or wristbands.
+Subscriptions take money automatically each month, so you never decide to
+pay again. Apps store your card so the purchase takes one tap. Each step
+removes a moment where you might have felt the cost and stopped.
+
+None of this means cards are bad. They are safer and more convenient, and
+for large planned purchases the effect is small. The risk is in the small,
+frequent, unplanned spending: the coffees, the delivery fees, the in-app
+extras, where nothing stands between wanting and paying.
+
+If you want the brake back, put some friction in. Remove saved cards from
+the apps you overuse. Check your balance before you buy rather than after.
+Or try one week on cash for the things you buy most often, and see how it
+feels to watch the money go.
+
+**Key references.** Prelec D, Simester D (2001). Always leave home without
+it: a further investigation of the credit-card effect on willingness to pay.
+*Marketing Letters* 12, 5-12. Prelec D, Loewenstein G (1998). The red and the
+black: mental accounting of savings and debt. *Marketing Science* 17, 4-28.
+
+```{=html}
+<div class="share" data-share></div>
+```

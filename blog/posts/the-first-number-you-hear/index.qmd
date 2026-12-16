@@ -1,0 +1,51 @@
+---
+title: "Why the first number you hear sticks"
+description: "Spin a wheel, see a 65, and your guess about something unrelated goes up. The first number in the room quietly sets the range for everything after it."
+image: /assets/social/the-first-number-you-hear-og.png
+author: "Mesfin Genie"
+date: "2026-12-11"
+categories: [behavioural economics, everyday]
+---
+
+A car salesperson opens at $38,000. You know it is a starting point. You
+negotiate hard and drive away paying $33,500, pleased with yourself. Had the
+opening number been $35,000, you would probably have felt just as pleased at
+$31,000.
+
+The first number you hear becomes an anchor. You adjust away from it, but
+not far enough, and you rarely notice how much of your final answer it
+decided.
+
+The classic demonstration is almost silly. In a 1974 experiment, people spun
+a wheel of fortune that was rigged to stop at either 10 or 65. They were then
+asked what percentage of African countries were members of the United
+Nations. People who saw 10 gave a median guess of 25 percent. People who saw
+65 guessed 45 percent. Everyone knew the wheel had nothing to do with the
+question.
+
+It gets stranger. In a later study, people wrote down the last two digits of
+their social security number before bidding on wine, chocolate and a
+cordless keyboard. Those with high digits bid considerably more than those
+with low ones, for the same items.
+
+Anchors are everywhere once you look. The "was $199" next to a $129 price.
+The first salary figure mentioned in a job offer. The suggested donation
+amounts on a charity form. The estimated cost a builder gives before seeing
+the job. In health, the first risk figure a patient hears tends to frame how
+every later number is judged.
+
+Two habits help. When you are about to negotiate, decide your own number
+before you hear theirs, and write it down. And when someone hands you a
+number, ask where it came from. If the answer is "nowhere in particular", it
+is still doing work on you.
+
+Better still, be the one who speaks first.
+
+**Key references.** Tversky A, Kahneman D (1974). Judgment under uncertainty:
+heuristics and biases. *Science* 185, 1124-1131. Ariely D, Loewenstein G,
+Prelec D (2003). Coherent arbitrariness: stable demand curves without stable
+preferences. *Quarterly Journal of Economics* 118, 73-106.
+
+```{=html}
+<div class="share" data-share></div>
+```

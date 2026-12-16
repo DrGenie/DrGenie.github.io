@@ -1,0 +1,49 @@
+---
+title: "Ninety percent survive, or ten percent die"
+description: "The same surgery, the same odds, described two ways. Patients and doctors choose differently depending on which version they hear."
+image: /assets/social/ninety-percent-survive-or-ten-percent-die-og.png
+author: "Mesfin Genie"
+date: "2026-12-16"
+categories: [behavioural economics, health]
+---
+
+Two descriptions of the same operation. In the first, 90 percent of patients
+survive. In the second, 10 percent of patients die. Nothing about the
+operation has changed. Which one would you agree to?
+
+Most people find the first more reassuring, and that is not a small effect.
+In a well-known study from 1982, people were asked to choose between surgery
+and radiation therapy for lung cancer. When the outcomes of surgery were
+described in terms of survival, far more chose surgery than when the same
+numbers were described in terms of death. The pattern held for patients, for
+students and for doctors.
+
+This is framing. The facts are fixed, but the frame decides what you notice:
+the people who live, or the people who do not. Survival framing draws
+attention to the gain. Mortality framing draws attention to the loss, and
+losses weigh more.
+
+It shows up well beyond surgery. A yoghurt that is 95 percent fat free
+sounds healthier than one that contains 5 percent fat. A vaccine that
+prevents 9 in 10 infections sounds better than one that fails in 1 in 10. A
+screening test that "misses 1 in 5 cancers" sounds worse than one that
+"finds 4 in 5".
+
+For patients, the practical step is simple. When you hear a number, turn it
+around. If you are told 90 percent survive, ask yourself how it feels to
+hear that 10 percent die, and the other way round. If the decision changes
+when the frame changes, the frame was doing too much of the work.
+
+For clinicians and health communicators, the honest approach is to give
+both versions, ideally as numbers of people: out of 100 people like you, 90
+are alive after a year, and 10 are not. It is slower. It is also the only
+version where the patient, and not the wording, makes the choice.
+
+**Key references.** McNeil BJ, Pauker SG, Sox HC, Tversky A (1982). On the
+elicitation of preferences for alternative therapies. *New England Journal
+of Medicine* 306, 1259-1262. Tversky A, Kahneman D (1981). The framing of
+decisions and the psychology of choice. *Science* 211, 453-458.
+
+```{=html}
+<div class="share" data-share></div>
+```

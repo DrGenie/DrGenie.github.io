@@ -1,0 +1,48 @@
+---
+title: "Why most drivers think they are above average"
+description: "Ask a room of drivers how good they are and nearly everyone is better than most. The maths does not work, and the same thinking shows up in health."
+image: /assets/social/why-most-drivers-think-they-are-above-average-og.png
+author: "Mesfin Genie"
+date: "2026-12-14"
+categories: [behavioural economics, everyday]
+---
+
+Ask people to rate their driving against everyone else on the road and
+something impossible happens. In a classic 1981 study, 93 percent of a group
+of American students rated themselves as more skilful than the median
+driver. Only half of any group can be above the median.
+
+This is overconfidence, and it is one of the most consistent patterns in
+how people judge themselves. We rate ourselves above average at driving,
+at judging character, at getting along with others, and at most things we
+care about. We are less generous about our chances of bad luck: most of us
+think we are less likely than others to have an accident, lose a job, or
+get ill.
+
+Part of it is how we judge. We know our own intentions and the near misses
+we avoided. We see other drivers only at their worst, cutting in or tailgating.
+Part of it is comfort. Believing you are in control is pleasant and lowers
+worry.
+
+In daily life this is mostly harmless. In health it can matter. People who
+think they are less likely than average to get ill are less likely to see
+themselves in a warning. A message that says "one in three people will..."
+is often read as "one in three other people". Screening invitations,
+vaccination campaigns and road safety adverts all run into the same wall.
+
+Two things help. Personal numbers beat average numbers: your own blood
+pressure, your own driving record, your own risk calculated from your age
+and history. And comparisons with people like you land better than
+comparisons with everyone.
+
+For yourself, a useful test is to ask what someone who knows you well, and
+is honest, would say about your driving. Then ask them.
+
+**Key references.** Svenson O (1981). Are we all less risky and more skillful
+than our fellow drivers? *Acta Psychologica* 47, 143-148. Weinstein ND
+(1980). Unrealistic optimism about future life events. *Journal of
+Personality and Social Psychology* 39, 806-820.
+
+```{=html}
+<div class="share" data-share></div>
+```

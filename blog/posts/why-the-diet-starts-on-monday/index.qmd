@@ -1,0 +1,49 @@
+---
+title: "Why the diet starts on Monday"
+description: "Mondays, the first of the month, New Year and birthdays all feel like clean pages. People really do start more on those days, and you can use that."
+image: /assets/social/why-the-diet-starts-on-monday-og.png
+author: "Mesfin Genie"
+date: "2026-12-13"
+categories: [behavioural economics, everyday, health]
+---
+
+Nobody starts a diet on a Thursday afternoon. We start on Monday. Or on the
+first of the month. Or on the first of January, with a gym bag packed the
+night before.
+
+This looks like procrastination, and partly it is. But there is something
+else going on. Dates that mark a beginning make it easier to feel that the
+old you, the one who kept skipping the gym, belongs to a previous chapter.
+The new chapter gets a fresh start.
+
+Researchers tested this using real behaviour. Google searches for the word
+"diet" rise at the start of each week, each month and each year. Gym visits
+at a university rose after the same landmarks, and also after birthdays and
+the start of a new semester. People were not only talking about change on
+those days. They were acting on it.
+
+The catch is the other side of the same habit. If change can only start on
+a clean page, then one bad Wednesday spoils the week, and the plan quietly
+waits for the next Monday. That is how the same diet gets started forty
+times a year. Economists call the underlying pull present bias: the cost of
+starting is now, the benefit is later, and now always wins unless something
+tips it.
+
+So use the landmarks, but do not wait for them. Pick a start date that
+already means something to you, and make it soon. Write down what you will
+do on the first day, not just what you hope to achieve. And plan in advance
+what you will do the day after a slip, so a bad Wednesday is just a bad
+Wednesday and not the end of the chapter.
+
+Health services can use this too. A reminder about a screening test or a
+quit-smoking programme lands better at the start of a month or a year than
+in the middle of nowhere.
+
+**Key references.** Dai H, Milkman KL, Riis J (2014). The fresh start
+effect: temporal landmarks motivate aspirational behavior. *Management
+Science* 60, 2563-2582. O'Donoghue T, Rabin M (1999). Doing it now or later.
+*American Economic Review* 89, 103-124.
+
+```{=html}
+<div class="share" data-share></div>
+```
