@@ -445,5 +445,84 @@
   "topic": "Everyday",
   "image": "/assets/social/why-99-does-not-feel-like-100-og.png",
   "minutes": 2
+ },
+ {
+  "slug": "the-first-number-you-hear",
+  "title": "Why the first number you hear sticks",
+  "description": "Spin a wheel, see a 65, and your guess about something unrelated goes up. The first number in the room quietly sets the range for everything after it.",
+  "date": "2026-12-11",
+  "categories": [
+   "behavioural economics",
+   "everyday"
+  ],
+  "topic": "Everyday",
+  "image": "/assets/social/the-first-number-you-hear-og.png",
+  "minutes": 2
+ },
+ {
+  "slug": "why-tapping-your-card-feels-free",
+  "title": "Why tapping your card feels free",
+  "description": "Handing over a fifty hurts a little. Tapping a card hurts much less. That small difference in pain changes how much people spend.",
+  "date": "2026-12-12",
+  "categories": [
+   "behavioural economics",
+   "everyday"
+  ],
+  "topic": "Everyday",
+  "image": "/assets/social/why-tapping-your-card-feels-free-og.png",
+  "minutes": 2
+ },
+ {
+  "slug": "why-the-diet-starts-on-monday",
+  "title": "Why the diet starts on Monday",
+  "description": "Mondays, the first of the month, New Year and birthdays all feel like clean pages. People really do start more on those days, and you can use that.",
+  "date": "2026-12-13",
+  "categories": [
+   "behavioural economics",
+   "everyday",
+   "health"
+  ],
+  "topic": "Everyday",
+  "image": "/assets/social/why-the-diet-starts-on-monday-og.png",
+  "minutes": 2
+ },
+ {
+  "slug": "why-most-drivers-think-they-are-above-average",
+  "title": "Why most drivers think they are above average",
+  "description": "Ask a room of drivers how good they are and nearly everyone is better than most. The maths does not work, and the same thinking shows up in health.",
+  "date": "2026-12-14",
+  "categories": [
+   "behavioural economics",
+   "everyday"
+  ],
+  "topic": "Everyday",
+  "image": "/assets/social/why-most-drivers-think-they-are-above-average-og.png",
+  "minutes": 2
+ },
+ {
+  "slug": "why-you-love-the-shelf-you-built",
+  "title": "Why you love the shelf you built",
+  "description": "The flat-pack bookshelf took three hours and one wobble. You would still not sell it for what it cost. Effort makes us value things more.",
+  "date": "2026-12-15",
+  "categories": [
+   "behavioural economics",
+   "everyday"
+  ],
+  "topic": "Everyday",
+  "image": "/assets/social/why-you-love-the-shelf-you-built-og.png",
+  "minutes": 2
+ },
+ {
+  "slug": "ninety-percent-survive-or-ten-percent-die",
+  "title": "Ninety percent survive, or ten percent die",
+  "description": "The same surgery, the same odds, described two ways. Patients and doctors choose differently depending on which version they hear.",
+  "date": "2026-12-16",
+  "categories": [
+   "behavioural economics",
+   "health"
+  ],
+  "topic": "Health and policy",
+  "image": "/assets/social/ninety-percent-survive-or-ten-percent-die-og.png",
+  "minutes": 2
  }
 ]

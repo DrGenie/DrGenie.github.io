@@ -1,0 +1,516 @@
+{
+ "why-99-does-not-feel-like-100": {
+  "concept": "Certainty effect",
+  "hook": "Would you pay more to cut a risk from 1% to 0% than from 60% to 59%?",
+  "takeaway": "Removing the last sliver of risk feels worth far more than the same cut anywhere else.",
+  "ask": "Where have you paid extra just to be sure?",
+  "poll": {
+   "q": "Which risk cut is worth more to you?",
+   "options": [
+    "From 1% to 0%",
+    "From 60% to 59%"
+   ],
+   "reveal": "Most people value the move to zero far more. The two cuts are the same size. Certainty carries a premium of its own."
+  }
+ },
+ "why-i-build-decision-tools": {
+  "concept": "Decision tools",
+  "hook": "What happens to a study after the paper is published?",
+  "takeaway": "A tool lets a decision-maker ask their own question of the same evidence.",
+  "ask": "Which decision would you want a tool like this for?"
+ },
+ "the-fifty-dollar-question": {
+  "concept": "Mental accounting",
+  "hook": "Would you drive 20 minutes to save $50?",
+  "takeaway": "We judge a saving against the price, not against the value of our time.",
+  "ask": "What is 20 minutes of your time worth?",
+  "poll": {
+   "q": "The same $50 saving, 20 minutes away. When do you make the trip?",
+   "options": [
+    "On a $200 jacket",
+    "On a $2,000 laptop",
+    "Both",
+    "Neither"
+   ],
+   "reveal": "Most people go for the jacket and skip the laptop. The saving is $50 either way. We measure it against the price tag, not against our time."
+  }
+ },
+ "the-ellsberg-paradox": {
+  "concept": "Ambiguity aversion",
+  "hook": "Known odds or unknown odds: which bet would you take?",
+  "takeaway": "People avoid unknown odds, and new health technologies usually come with unknown odds.",
+  "ask": "Would you try a new treatment with little track record?",
+  "poll": {
+   "q": "An urn holds 30 red balls and 60 black or yellow in an unknown mix. Bet on:",
+   "options": [
+    "Red",
+    "Black"
+   ],
+   "reveal": "Most people bet on red, the colour with known odds, even though nothing says black is less likely."
+  }
+ },
+ "preference-research-and-vaccine-mandates": {
+  "concept": "Policy design",
+  "hook": "Is a vaccine mandate one policy, or many?",
+  "takeaway": "Support depends on the design: who is covered, the exemptions, the penalty and how long it lasts.",
+  "ask": "Which part of a mandate matters most to you?"
+ },
+ "the-allais-paradox": {
+  "concept": "Allais paradox",
+  "hook": "$1 million for sure, or a gamble that could pay $5 million?",
+  "takeaway": "A certain outcome changes how we weigh everything else in a gamble.",
+  "ask": "Would you take the sure thing?",
+  "poll": {
+   "q": "Choose one: $1 million for certain, or a gamble with 10% chance of $5 million, 89% of $1 million and 1% of nothing.",
+   "options": [
+    "The sure $1 million",
+    "The gamble"
+   ],
+   "reveal": "Most people take the sure million here, then pick the riskier option when nothing is certain. Standard theory says both answers cannot be right."
+  }
+ },
+ "does-feedback-help-people-choose": {
+  "concept": "Feedback in surveys",
+  "hook": "Does telling people they were inconsistent improve their answers?",
+  "takeaway": "Feedback can cut mistakes, but it can also steer people towards answers that suit the model.",
+  "ask": "Have you ever changed an answer because a form told you to?"
+ },
+ "risk-versus-ambiguity": {
+  "concept": "Risk and ambiguity",
+  "hook": "A coin you checked, or a coin from a stranger's pocket?",
+  "takeaway": "Known odds and unknown odds feel very different, even when the average is the same.",
+  "ask": "Where do you face odds nobody can tell you?",
+  "poll": {
+   "q": "Which coin would you bet on?",
+   "options": [
+    "The coin I inspected",
+    "The stranger's coin"
+   ],
+   "reveal": "Most people choose the coin they checked. Unknown odds feel worse than known ones, even with no reason to think they are."
+  }
+ },
+ "what-eye-tracking-reveals": {
+  "concept": "Attention",
+  "hook": "When you fill in a survey, do you read every line?",
+  "takeaway": "People skip information when they choose, and what they skip changes what their answers mean.",
+  "ask": "Be honest: what do you skip when you compare options?",
+  "poll": {
+   "q": "Before choosing between options, do you read every detail?",
+   "options": [
+    "Every detail",
+    "I skim"
+   ],
+   "reveal": "Eye tracking shows many people skip parts of a choice, often the same parts. A model that assumes they read everything can mislead."
+  }
+ },
+ "loss-aversion-in-health-and-policy": {
+  "concept": "Loss aversion",
+  "hook": "Does losing $100 hurt more than winning $100 pleases?",
+  "takeaway": "Losses weigh roughly twice as much as equal gains, and that shapes health and policy choices.",
+  "ask": "What loss would you avoid even at a cost?",
+  "poll": {
+   "q": "A coin flip: heads you win $150, tails you lose $100. Do you play?",
+   "options": [
+    "Play",
+    "Pass"
+   ],
+   "reveal": "Many people pass, even though the bet favours them. A loss tends to weigh about twice as much as an equal gain."
+  }
+ },
+ "averages-hide-the-people-who-matter": {
+  "concept": "Preference differences",
+  "hook": "What if the average person in your data does not exist?",
+  "takeaway": "An average of two groups who want opposite things describes nobody.",
+  "ask": "Where have you been treated like the average person?"
+ },
+ "insurance-and-lottery-tickets": {
+  "concept": "Probability weighting",
+  "hook": "Insurance and a lottery ticket: why buy both?",
+  "takeaway": "We overweight small chances, so a long-shot win and a long-shot loss both loom large.",
+  "ask": "Which long shot do you pay for?",
+  "poll": {
+   "q": "Do you have insurance and also buy the odd lottery ticket?",
+   "options": [
+    "Both",
+    "Only insurance",
+    "Neither"
+   ],
+   "reveal": "Plenty of people do both. Small chances feel bigger than they are, whether they are a jackpot or a disaster."
+  }
+ },
+ "what-a-discrete-choice-experiment-measures": {
+  "concept": "Discrete choice experiments",
+  "hook": "How do you measure what people value when there is no price tag?",
+  "takeaway": "A choice experiment measures trade-offs: what people will give up to get more of something else.",
+  "ask": "What trade-off would you want measured?"
+ },
+ "round-numbers-and-the-left-digit": {
+  "concept": "Left-digit effect",
+  "hook": "Is $19,998 really cheaper than $20,000?",
+  "takeaway": "The left-most digit does more work than it should, so a $2 cut can feel like a new price bracket.",
+  "ask": "Which price ending in 99 got you?",
+  "poll": {
+   "q": "Which feels like the better deal?",
+   "options": [
+    "$19,998",
+    "$20,000"
+   ],
+   "reveal": "Most people feel $19,998 sits in a lower bracket. The difference is $2. The first digit does the work."
+  }
+ },
+ "what-i-got-wrong-about-vaccine-mandates": {
+  "concept": "Preference groups",
+  "hook": "Is opposition to mandates one line from pro to anti?",
+  "takeaway": "People sort into groups that care about different parts of a policy, not onto a single line.",
+  "ask": "What assumption have you had to drop?"
+ },
+ "the-benchmark-before-bias": {
+  "concept": "The rational benchmark",
+  "hook": "Why start behavioural economics with rational choice?",
+  "takeaway": "You need a clear benchmark before a departure from it means anything.",
+  "ask": "What is your favourite example of irrational choice?"
+ },
+ "why-apps-autoplay-the-next-episode": {
+  "concept": "Friction",
+  "hook": "Who decided the next episode should start?",
+  "takeaway": "Apps remove friction where they want you to stay and add it where they want you to stop.",
+  "ask": "Which app is hardest for you to put down?",
+  "poll": {
+   "q": "When the countdown to the next episode starts, you usually:",
+   "options": [
+    "Let it play",
+    "Stop it"
+   ],
+   "reveal": "Many people let it play. Continuing is the default; stopping takes an action."
+  }
+ },
+ "the-tyranny-of-the-default": {
+  "concept": "Defaults",
+  "hook": "How many of today's choices did you actually make?",
+  "takeaway": "The preset option is the one most people keep, so whoever sets it shapes the outcome.",
+  "ask": "Which default have you never changed?",
+  "poll": {
+   "q": "Switching organ donation from opt-in to opt-out would change consent rates:",
+   "options": [
+    "A little",
+    "A lot"
+   ],
+   "reveal": "A lot. Opt-out countries often have consent above 90 percent; opt-in countries can sit below 20. The default does much of the work."
+  }
+ },
+ "the-power-of-free": {
+  "concept": "Zero price effect",
+  "hook": "Premium chocolate for 14 cents, or an ordinary one for free?",
+  "takeaway": "Free is not just a low price. It pulls us in a way that a few cents never could.",
+  "ask": "What free thing cost you the most?",
+  "poll": {
+   "q": "Which would you take?",
+   "options": [
+    "Premium chocolate, 14 cents",
+    "Ordinary chocolate, free"
+   ],
+   "reveal": "In the experiment most people switched to the free one, though the gap between the two prices had not changed."
+  }
+ },
+ "the-question-behind-the-question": {
+  "concept": "Constructed preferences",
+  "hook": "Ask the same question twice and get two answers. Who is wrong?",
+  "takeaway": "Answers are built on the spot, so the way you ask shapes what gets built.",
+  "ask": "When did a question's wording change your answer?"
+ },
+ "why-a-pay-rise-stops-feeling-like-one": {
+  "concept": "Reference points",
+  "hook": "How long did your last pay rise feel like a pay rise?",
+  "takeaway": "We feel changes, not levels, and the reference point keeps moving.",
+  "ask": "What new normal crept up on you?",
+  "poll": {
+   "q": "Your last pay rise felt like a pay rise for:",
+   "options": [
+    "A few weeks",
+    "A few months",
+    "Still does"
+   ],
+   "reveal": "For most people it fades within weeks. Once the new amount becomes expected, it stops producing any feeling."
+  }
+ },
+ "only-three-left-in-stock": {
+  "concept": "Scarcity",
+  "hook": "Only 3 left in stock. Do you believe it?",
+  "takeaway": "Scarcity raises the value of the item and the cost of waiting, both at once.",
+  "ask": "What did 'only a few left' make you buy?",
+  "poll": {
+   "q": "'Only 3 left' on a product page makes you:",
+   "options": [
+    "Buy sooner",
+    "Ignore it"
+   ],
+   "reveal": "Even people who know the tactic tend to act faster. Knowing the name of a trick is not the same as being immune to it."
+  }
+ },
+ "why-free-shipping-costs-you-money": {
+  "concept": "Mental accounting",
+  "hook": "Would you spend $14 to avoid a $6 fee?",
+  "takeaway": "A fee feels like a loss and a purchase feels like a gain, even when the purchase costs more.",
+  "ask": "What did you add to reach free shipping?",
+  "poll": {
+   "q": "Your basket is $46. Free shipping starts at $50. Shipping is $6. You:",
+   "options": [
+    "Pay the $6",
+    "Add something to reach $50"
+   ],
+   "reveal": "Many people add the item. The $6 feels like money for nothing; the $14 feels like something you get to keep."
+  }
+ },
+ "why-a-bigger-plate-makes-you-eat-more": {
+  "concept": "Plate size illusion",
+  "hook": "Can a plate make you eat more?",
+  "takeaway": "Your eye judges a portion against the rim, so bigger plates lead to bigger servings.",
+  "ask": "What size are your dinner plates?",
+  "poll": {
+   "q": "The same portion on two plates. Which looks bigger?",
+   "options": [
+    "On the small plate",
+    "On the large plate"
+   ],
+   "reveal": "On the small plate. Food is judged against the rim, so people serve and eat more from large plates."
+  }
+ },
+ "why-your-doctor-cannot-tell-you-what-to-do": {
+  "concept": "Preference-sensitive decisions",
+  "hook": "Why won't your doctor just tell you what to do?",
+  "takeaway": "When the evidence is balanced, the right choice depends on which future you would rather live with.",
+  "ask": "Would you want the doctor to decide for you?",
+  "poll": {
+   "q": "Two treatments, same survival odds. Which would you choose?",
+   "options": [
+    "Higher risk of long-term incontinence",
+    "Higher risk of lasting fatigue"
+   ],
+   "reveal": "There is no medical right answer. People split, because it depends on what matters most in your own life."
+  }
+ },
+ "why-you-cannot-pick-anything-to-watch": {
+  "concept": "Choice overload",
+  "hook": "Thousands of shows and nothing to watch?",
+  "takeaway": "Past a point, more options mean more effort, more doubt and more walking away.",
+  "ask": "How long did you scroll before choosing last night?",
+  "poll": {
+   "q": "Which jam stall sold more?",
+   "options": [
+    "6 flavours",
+    "24 flavours"
+   ],
+   "reveal": "The 6-flavour table led to far more purchases. More choice meant more people walked away with nothing."
+  }
+ },
+ "why-waiting-rooms-feel-longer": {
+  "concept": "Psychology of waiting",
+  "hook": "Why does ten minutes in a waiting room feel like twenty?",
+  "takeaway": "Uncertain, unexplained and idle waits feel longer, and services can change all three.",
+  "ask": "What would make your clinic's wait feel shorter?",
+  "poll": {
+   "q": "Which wait feels shorter?",
+   "options": [
+    "20 minutes, told in advance",
+    "10 minutes, told nothing"
+   ],
+   "reveal": "For many people, the first. A known, explained wait feels shorter than an uncertain one."
+  }
+ },
+ "the-gym-membership-you-never-use": {
+  "concept": "Present bias",
+  "hook": "How much does each gym visit really cost you?",
+  "takeaway": "We buy for the person we plan to be, and pricing is designed around the gap.",
+  "ask": "What did you pay for your future self that you never used?",
+  "poll": {
+   "q": "$70 a month for about four visits, or $10 a visit with a pass?",
+   "options": [
+    "Monthly membership",
+    "Pay per visit"
+   ],
+   "reveal": "In the study most people took the membership and paid about $17 a visit. They were paying for the person they planned to be."
+  }
+ },
+ "the-lost-ticket": {
+  "concept": "Mental accounting",
+  "hook": "You lost your $50 ticket. Do you buy another?",
+  "takeaway": "The same $50 feels different depending on which mental account it comes from.",
+  "ask": "Which would hurt more: losing the ticket or the cash?",
+  "poll": {
+   "q": "You lose your $50 theatre ticket on the way. Buy another?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "reveal": "Most people say no. But if they lose $50 in cash instead, most still buy the ticket. Same money, different account."
+  }
+ },
+ "why-the-second-slice-never-tastes-as-good": {
+  "concept": "Diminishing marginal utility",
+  "hook": "Why is the first slice always the best?",
+  "takeaway": "Each extra unit gives a little less than the one before, so spreading good things out makes them last.",
+  "ask": "What is better rationed?"
+ },
+ "why-the-medium-popcorn-always-wins": {
+  "concept": "Decoy effect",
+  "hook": "Small $5, medium $8, large $8.50. Which do you buy?",
+  "takeaway": "A decoy option is not there to be bought. It is there to make another option look like a bargain.",
+  "ask": "Where have you spotted a decoy price?",
+  "poll": {
+   "q": "Small $5, medium $8, large $8.50. You buy:",
+   "options": [
+    "Small",
+    "Medium",
+    "Large"
+   ],
+   "reveal": "Most people take the large. The medium is there to make the large look like a bargain."
+  }
+ },
+ "why-you-tip-more-when-the-screen-asks": {
+  "concept": "Defaults and social pressure",
+  "hook": "Did the card machine just choose your tip?",
+  "takeaway": "Preset options, a watching audience and percentages all push the tip up.",
+  "ask": "Do you press the middle button?",
+  "poll": {
+   "q": "The screen shows 15%, 20%, 25% and a small 'no tip'. You press:",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "No tip"
+   ],
+   "reveal": "Most people land on a preset button. The options act as a default, and the choice is made in public."
+  }
+ },
+ "why-you-keep-watching-a-bad-movie": {
+  "concept": "Sunk cost",
+  "hook": "Forty minutes in and the movie is bad. Do you leave?",
+  "takeaway": "Time and money already spent are gone either way. Only what comes next is still yours.",
+  "ask": "What are you finishing only because you started?",
+  "poll": {
+   "q": "Forty minutes into a bad movie, you:",
+   "options": [
+    "Stay to the end",
+    "Walk out"
+   ],
+   "reveal": "Most people stay. The forty minutes are gone whether you stay or not. Only the next eighty are still yours to spend."
+  }
+ },
+ "why-ten-thousand-steps": {
+  "concept": "Round-number goals",
+  "hook": "Where did 10,000 steps a day come from?",
+  "takeaway": "Round numbers become targets whether or not the evidence supports them.",
+  "ask": "Which round-number goal do you chase?",
+  "poll": {
+   "q": "The 10,000 steps target came from:",
+   "options": [
+    "A medical study",
+    "A 1965 pedometer name"
+   ],
+   "reveal": "A Japanese pedometer sold in 1965. Its name meant roughly 'ten thousand steps meter', and the round number stuck."
+  }
+ },
+ "why-the-other-queue-always-moves-faster": {
+  "concept": "Loss aversion and memory",
+  "hook": "Does the other queue really move faster?",
+  "takeaway": "Losing to the other lane is more memorable than winning, so it feels like it happens every time.",
+  "ask": "Do you switch lanes?",
+  "poll": {
+   "q": "When you switch queues, the old one speeds up:",
+   "options": [
+    "Almost always",
+    "Sometimes"
+   ],
+   "reveal": "It feels like always. Over time both lanes move at about the same rate; the losses are just easier to remember."
+  }
+ },
+ "the-first-number-you-hear": {
+  "concept": "Anchoring",
+  "hook": "Can a random number change your guess?",
+  "takeaway": "The first number in the room sets the range, and we adjust from it too little.",
+  "ask": "Where did a first offer anchor you?",
+  "poll": {
+   "q": "A wheel stops on 65. What share of African countries are in the UN?",
+   "options": [
+    "Under 30%",
+    "30 to 50%",
+    "Over 50%"
+   ],
+   "reveal": "People who saw 65 guessed a median of 45 percent; those who saw 10 guessed 25 percent. The wheel had nothing to do with it."
+  }
+ },
+ "why-tapping-your-card-feels-free": {
+  "concept": "Pain of paying",
+  "hook": "Would you spend more by card than with cash?",
+  "takeaway": "Less visible money means less pain of paying, and less brake on spending.",
+  "ask": "What do you buy more of since you started tapping?",
+  "poll": {
+   "q": "Would you pay the same for a ticket by card as in cash?",
+   "options": [
+    "Yes, the same",
+    "No, more by card",
+    "No, more in cash"
+   ],
+   "reveal": "In one well-known study, people paying by card offered roughly twice as much for the same tickets."
+  }
+ },
+ "why-the-diet-starts-on-monday": {
+  "concept": "Fresh start effect",
+  "hook": "Why does the diet always start on Monday?",
+  "takeaway": "Mondays, new months and birthdays feel like clean pages, and people really do start more on them.",
+  "ask": "What are you starting on Monday?",
+  "poll": {
+   "q": "When do you start a new habit?",
+   "options": [
+    "Today",
+    "Next Monday",
+    "The first of the month",
+    "New Year"
+   ],
+   "reveal": "Most people wait for a landmark. Diet searches and gym visits really do rise after them. Use the landmark, but pick one soon."
+  }
+ },
+ "why-most-drivers-think-they-are-above-average": {
+  "concept": "Overconfidence",
+  "hook": "Are you a better driver than most?",
+  "takeaway": "Most of us rate ourselves above average, which makes warnings feel like they are about other people.",
+  "ask": "What would an honest friend say about your driving?",
+  "poll": {
+   "q": "Compared with other drivers, you are:",
+   "options": [
+    "Above average",
+    "About average",
+    "Below average"
+   ],
+   "reveal": "In a classic study, 93 percent of American students rated themselves above the median driver. Only half can be."
+  }
+ },
+ "why-you-love-the-shelf-you-built": {
+  "concept": "IKEA effect",
+  "hook": "Why do we love the things we built ourselves?",
+  "takeaway": "Effort that ends in a finished result makes us value it more, flaws and all.",
+  "ask": "What did you build that you will never get rid of?",
+  "poll": {
+   "q": "Your wobbly self-built shelf or a perfect ready-made one, same price?",
+   "options": [
+    "My shelf",
+    "Ready-made"
+   ],
+   "reveal": "Many people keep their own. In experiments, people paid noticeably more for boxes they had assembled themselves."
+  }
+ },
+ "ninety-percent-survive-or-ten-percent-die": {
+  "concept": "Framing",
+  "hook": "90% survive, or 10% die: which operation would you choose?",
+  "takeaway": "The same numbers framed as survival or as death lead people, and doctors, to different choices.",
+  "ask": "Turn the number around. Does your choice change?",
+  "poll": {
+   "q": "Which operation would you agree to?",
+   "options": [
+    "90% of patients survive",
+    "10% of patients die"
+   ],
+   "reveal": "They are the same operation. In a 1982 study, far more people chose surgery when it was described in terms of survival. Doctors too."
+  }
+ }
+}
