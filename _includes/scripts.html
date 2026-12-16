@@ -243,19 +243,23 @@
     link:     '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.6 9.4a2.6 2.6 0 0 0 3.7 0l2-2a2.6 2.6 0 0 0-3.7-3.7l-.8.8"/><path d="M9.4 6.6a2.6 2.6 0 0 0-3.7 0l-2 2a2.6 2.6 0 0 0 3.7 3.7l.8-.8"/></svg>'
   };
 
+  ICON.facebook = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.2 14V8.6h1.8l.3-2.1H9.2V5.2c0-.6.2-1 1-1h1.1V2.3a14 14 0 0 0-1.6-.1c-1.6 0-2.7 1-2.7 2.8v1.5H5.2v2.1H7V14"/></svg>';
+  ICON.whatsapp = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5l.8-2.8A5.6 5.6 0 1 1 5.4 12.8z"/><path d="M6.2 5.6c.2-.3.6-.3.7 0l.4 1c.1.2 0 .4-.2.6l-.3.3c.4.8 1 1.4 1.8 1.8l.3-.3c.2-.2.4-.2.6-.1l1 .4c.3.1.3.5 0 .7-.6.6-1.5.7-2.3.3a5.3 5.3 0 0 1-2.4-2.4c-.4-.8-.3-1.7.4-2.3z"/></svg>';
   ICON.instagram = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="2.5" width="11" height="11" rx="3.2"/><circle cx="8" cy="8" r="2.8"/><circle cx="11.4" cy="4.6" r="0.5" fill="currentColor"/></svg>';
   ICON.download = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M5 7.2L8 10.2l3-3M3 12.5h10"/></svg>';
 
   var targets = [
     ["linkedin", "LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + eu],
-    ["x",        "X",        "https://x.com/intent/tweet?url=" + eu + "&text=" + et],
-    ["bluesky",  "Bluesky",  "https://bsky.app/intent/compose?text=" + et + "%20" + eu],
-    ["mail",     "Email",    "mailto:?subject=" + et + "&body=" + eu]
+    ["facebook", "Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + eu],
+    ["whatsapp", "WhatsApp", "https://wa.me/?text={T}%20" + eu],
+    ["x",        "X",        "https://x.com/intent/tweet?url=" + eu + "&text={T}"],
+    ["bluesky",  "Bluesky",  "https://bsky.app/intent/compose?text={T}%20" + eu],
+    ["mail",     "Email",    "mailto:?subject=" + et + "&body={T}%0A%0A" + eu]
   ];
 
   var html = '<p class="share-label">' + (document.body.classList.contains('essay') ? 'Share this essay' : 'Share this page') + '</p><ul class="share-row">';
   targets.forEach(function (t) {
-    html += '<li><a class="share-btn" href="' + t[2] + '" rel="noopener noreferrer" target="_blank">' +
+    html += '<li><a class="share-btn" data-tpl="' + t[2] + '" href="' + t[2].replace(/\{T\}/g, et) + '" rel="noopener noreferrer" target="_blank">' +
             ICON[t[0]] + '<span>' + t[1] + '</span></a></li>';
   });
   html += '<li><button type="button" class="share-btn" id="share-ig">' + ICON.instagram +
@@ -363,7 +367,7 @@
   var words = main.textContent.trim().split(/\s+/).length;
   var meta = document.querySelector(".quarto-title-meta");
   function add(cls, html) { if (!meta) return; var d = document.createElement("div"); d.className = cls; d.innerHTML = html; meta.appendChild(d); }
-  add("em-rt", Math.max(1, Math.ceil(words / 220)) + " min read");
+  if (!document.querySelector(".em-rt")) add("em-rt", Math.max(1, Math.ceil(words / 220)) + " min read");
   Array.prototype.forEach.call(main.querySelectorAll("p"), function (p) {
     var s = p.querySelector("strong");
     if (s && p.firstElementChild === s && /^(key )?references?\.?$/i.test(s.textContent.trim())) {
@@ -381,8 +385,7 @@
   fetch("/assets/posts.json").then(function (r) { return r.json(); }).then(function (posts) {
     var me = posts.filter(function (p) { return p.slug === slug; })[0]; if (!me) return;
     var key = me.topic.toLowerCase().replace(/\s+/g, "-");
-    add("em-topic", '<a href="/blog/?topic=' + key + '">' + me.topic + "</a>");
-    if (meta) meta.insertBefore(meta.lastChild, meta.children[1]);
+    if (!document.querySelector(".em-topic")) add("em-topic", '<a href="/blog/?topic=' + key + '">' + me.topic + "</a>");
     var same = posts.filter(function (p) { return p.slug !== slug && p.topic === me.topic; });
     var rest = posts.filter(function (p) { return p.slug !== slug && p.topic !== me.topic; });
     same.sort(function (a, b) { return Math.abs(new Date(a.date) - new Date(me.date)) - Math.abs(new Date(b.date) - new Date(me.date)); });
@@ -546,6 +549,33 @@
   }
   window.addEventListener("hashchange", fromHash);
   fromHash();
+})();
+
+/* Essays: the quick question before the essay and the closing prompt are
+   written into the page at build time (scripts/engage_inject.py). Here the
+   poll buttons are wired up, the answer is kept in this browser only, and
+   the share links carry the essay's opening question. */
+(function () {
+  if (!document.body.classList.contains("essay")) return;
+  var slug = location.pathname.replace(/\/$/, "").split("/").pop();
+  var box = document.querySelector(".poll");
+  if (box) {
+    var key = "poll:" + slug, btns = box.querySelectorAll(".poll-opts button"), rev = box.querySelector(".poll-r");
+    function pick(i, store) {
+      Array.prototype.forEach.call(btns, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-i") === String(i) ? "true" : "false"); });
+      rev.hidden = false; box.classList.add("is-answered");
+      if (store) { try { localStorage.setItem(key, i); } catch (x) {} }
+    }
+    Array.prototype.forEach.call(btns, function (b) { b.addEventListener("click", function () { pick(b.getAttribute("data-i"), true); }); });
+    try { var saved = localStorage.getItem(key); if (saved !== null) pick(saved, false); } catch (x) {}
+  }
+  var share = document.querySelector("[data-share][data-hook]");
+  if (share) {
+    var text = encodeURIComponent(share.getAttribute("data-hook"));
+    Array.prototype.forEach.call(share.querySelectorAll("a[data-tpl]"), function (a) { a.href = a.getAttribute("data-tpl").replace(/\{T\}/g, text); });
+    var lab = share.querySelector(".share-label");
+    if (lab) lab.textContent = "Ask your friends the same question";
+  }
 })();
 
 </script>

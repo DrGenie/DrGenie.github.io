@@ -8,6 +8,7 @@ project:
   post-render:
     - scripts/fix_titles.py
     - scripts/redirects.py
+    - scripts/engage_inject.py
   render:
     - index.qmd
     - 404.qmd
@@ -96,6 +97,10 @@ format:
     include-in-header: _includes/head.html
     include-after-body: _includes/scripts.html
     title-block-banner: false
+    from: markdown-tex_math_dollars
+    html-math-method: plain
+    footnotes-hover: false
+    citations-hover: false
 
 execute:
   freeze: auto
